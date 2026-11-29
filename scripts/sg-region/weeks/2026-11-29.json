@@ -9,6 +9,76 @@
   },
   "sermons": [
     {
+      "church": "Emmaus Road Church",
+      "city": "Bozeman",
+      "state": "MT",
+      "preacher": "Ron Boomsma",
+      "title": "The Greatest Gift - Our Prophet Acts 3:17-24",
+      "ref": "Acts 3:17-24",
+      "url": "/SGchurch/EmmausRoadBozeman/sermons/the-greatest-gift-our-prophet-acts-3-17-24-2026-11-29.html",
+      "lines": [
+        {
+          "text": "Jesus brings to us more than a word for a certain people at a certain time in history. He Himself is that living Word for all people, for all times, for all places.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "So the life of the prophet is called, drawn, compelled, obligated. Receiving the word of the Lord is sweet and satisfying. The communion with the Lord is captivating and consuming. The execution of it is often hard and costly, creating conflict and a pain that can neither be resolved or avoid it.",
+          "anchor": "unit-21"
+        },
+        {
+          "text": "Our aim for Advent this year is to draw attention to the greatest gift, who is Christ, to do what Advent means, to prepare our hearts for the arrival of the greatest gift, that we would approach Christmas this year with a fresh awareness of how great this gift is.",
+          "anchor": "unit-5"
+        },
+        {
+          "text": "We need to see in Christmas, in the incarnation, God taking on human nature, that that baby lying in a manger was God saying to us, you need a prophet to speak truth to you.",
+          "anchor": "unit-12"
+        },
+        {
+          "text": "What makes a good gift is the fact that the giver knows both the need and the desires of the person and seeks to fulfill that.",
+          "anchor": "unit-2"
+        }
+      ],
+      "external": [
+        {
+          "text": "if you can do anything else, do it",
+          "author": "Charles Spurgeon",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-19",
+          "excerpt": false
+        },
+        {
+          "text": "Christ as our Redeemer executes the offices of a prophet, a of a priest and of a king, both in His estate of humiliation and exaltation.",
+          "author": "Westminster Shorter Catechism",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "transcript",
+          "excerpt": false
+        },
+        {
+          "text": "therefore, in order that faith— here's the purpose— in order that faith may find a firm basis for salvation in Christ and thus rest in Him, this principle must be laid down: the office enjoined upon Christ by the Father consists of 3 parts, for He was given to be Prophet, King, and Priest. Yet it would be of little value to know these names without understanding their purpose and use.",
+          "author": "Calvin",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "transcript",
+          "excerpt": false
+        },
+        {
+          "text": "The threefold office of Christ perfectly matches the spiritual needs of sinners. As prophet, Christ takes away our foolishness and ignorance. As priest, he takes away our guilt and condemnation. As king, he takes away our corruption and spiritual enslavement.",
+          "author": "Joel Beeke and Paul Smalley",
+          "work": "The Essentials of Reformed Systematic Theology",
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-10",
+          "excerpt": false
+        }
+      ],
+      "short": "Emmaus Rd · Bozeman"
+    },
+    {
       "church": "Providence Community Church",
       "city": "Lenexa",
       "state": "KS",
