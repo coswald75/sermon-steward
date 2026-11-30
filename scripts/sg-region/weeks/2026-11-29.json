@@ -9,58 +9,6 @@
   },
   "sermons": [
     {
-      "church": "Cross of Grace Church",
-      "city": "Chaska",
-      "state": "MN",
-      "preacher": "Rick Gamache",
-      "title": "Ruth in Review",
-      "ref": "Ephesians 3:14-21",
-      "url": "/SGchurch/CrossOfGraceChaska/sermons/ruth-in-review-2026-11-29.html",
-      "lines": [
-        {
-          "text": "He didn't do that just so that we could be forgiven and delivered from God's wrath and saved from hell. Glorious as all that is, he did it so that we could be filled with all the fullness of God here, now, in this life today.",
-          "anchor": "unit-3"
-        },
-        {
-          "text": "Christ's love is an ocean. Right? An infinite and dangerous and thrilling and beautiful ocean. And he wants us to get in and experience it.",
-          "anchor": "unit-17"
-        },
-        {
-          "text": "It was for me. And what does it mean that Christ loved me and gave himself up for me? It means he paid the highest price possible by going to the depths in order to give me the greatest gift possible.",
-          "anchor": "unit-25"
-        },
-        {
-          "text": "I go back to this prayer and I'm reminded of how puny most of my prayers are. They're myopic, right? I tend to pray instinctively about my immediate needs.",
-          "anchor": "unit-3"
-        },
-        {
-          "text": "By the power of his Spirit, he is turning our hearts more and more into a residence appropriate for him. He's cleaning, he's remodeling, he's repairing, he's expanding.",
-          "anchor": "unit-13"
-        }
-      ],
-      "external": [
-        {
-          "text": "I confess freely that I do not recall in my preaching ministry having dealt with anything in the Scripture where I have been so conscious of my own inadequacy and inability as with this particular passage. I do not claim to be able to make authoritative statements, but by the grace of God, I regard it as a great privilege just to hold these things before you and to beseech you in a spirit of humility to look them and to ponder them and to pray about them with a desire to enter into that position where, coming face to face with God and the Lord Jesus through the Holy Spirit, we may well find ourselves to be speechless because of the transcendent glory with which we are confronted.",
-          "author": "Martyn Lloyd-Jones",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-1",
-          "excerpt": false
-        },
-        {
-          "text": "I experienced a constant, clear, and lively sense of the heavenly sweetness of Christ's excellent and transcendent love, of his nearness to me and of my dearness to him, with an inexpressibly sweet calmness of soul and entire rest in him. I seemed to myself to perceive a glow of divine love come down from the heart of Christ in heaven into my heart in a constant stream, like a stream of sweet light. At the same time, my heart and soul all flowed out in love to Christ so that there seemed to be a constant flowing and reflowing of heavenly and divine love from Christ's heart to mine. And I appeared myself to float or swim in these bright, sweet beams of the love of Christ, like the moats swimming in the beams of the sun. I think that what I felt each minute during the continuance of the whole time was worth more than all the outward comfort and pleasure which I had enjoyed in my whole life put together. It was pure delight which fed and satisfied the soul. It was pleasure without the least thing or any interruption. It was sweetness my soul was lost It seemed to be all that my feeble frame could sustain of that fullness of joy which is felt by those who behold the face of Christ and share his love in the heavenly world.",
-          "author": "Sarah Edwards",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-27",
-          "excerpt": false
-        }
-      ],
-      "short": "Cross of Grace · Chaska"
-    },
-    {
       "church": "Providence Community Church",
       "city": "Lenexa",
       "state": "KS",
@@ -189,6 +137,58 @@
         }
       ],
       "short": "Center Church · Star"
+    },
+    {
+      "church": "Cross of Grace Church",
+      "city": "Chaska",
+      "state": "MN",
+      "preacher": "Rick Gamache",
+      "title": "Ruth in Review",
+      "ref": "Ephesians 3:14-21",
+      "url": "/SGchurch/CrossOfGraceChaska/sermons/ruth-in-review-2026-11-29.html",
+      "lines": [
+        {
+          "text": "He didn't do that just so that we could be forgiven and delivered from God's wrath and saved from hell. Glorious as all that is, he did it so that we could be filled with all the fullness of God here, now, in this life today.",
+          "anchor": "unit-3"
+        },
+        {
+          "text": "Christ's love is an ocean. Right? An infinite and dangerous and thrilling and beautiful ocean. And he wants us to get in and experience it.",
+          "anchor": "unit-17"
+        },
+        {
+          "text": "It was for me. And what does it mean that Christ loved me and gave himself up for me? It means he paid the highest price possible by going to the depths in order to give me the greatest gift possible.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "I go back to this prayer and I'm reminded of how puny most of my prayers are. They're myopic, right? I tend to pray instinctively about my immediate needs.",
+          "anchor": "unit-3"
+        },
+        {
+          "text": "By the power of his Spirit, he is turning our hearts more and more into a residence appropriate for him. He's cleaning, he's remodeling, he's repairing, he's expanding.",
+          "anchor": "unit-13"
+        }
+      ],
+      "external": [
+        {
+          "text": "I confess freely that I do not recall in my preaching ministry having dealt with anything in the Scripture where I have been so conscious of my own inadequacy and inability as with this particular passage. I do not claim to be able to make authoritative statements, but by the grace of God, I regard it as a great privilege just to hold these things before you and to beseech you in a spirit of humility to look them and to ponder them and to pray about them with a desire to enter into that position where, coming face to face with God and the Lord Jesus through the Holy Spirit, we may well find ourselves to be speechless because of the transcendent glory with which we are confronted.",
+          "author": "Martyn Lloyd-Jones",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-1",
+          "excerpt": false
+        },
+        {
+          "text": "I experienced a constant, clear, and lively sense of the heavenly sweetness of Christ's excellent and transcendent love, of his nearness to me and of my dearness to him, with an inexpressibly sweet calmness of soul and entire rest in him. I seemed to myself to perceive a glow of divine love come down from the heart of Christ in heaven into my heart in a constant stream, like a stream of sweet light. At the same time, my heart and soul all flowed out in love to Christ so that there seemed to be a constant flowing and reflowing of heavenly and divine love from Christ's heart to mine. And I appeared myself to float or swim in these bright, sweet beams of the love of Christ, like the moats swimming in the beams of the sun. I think that what I felt each minute during the continuance of the whole time was worth more than all the outward comfort and pleasure which I had enjoyed in my whole life put together. It was pure delight which fed and satisfied the soul. It was pleasure without the least thing or any interruption. It was sweetness my soul was lost It seemed to be all that my feeble frame could sustain of that fullness of joy which is felt by those who behold the face of Christ and share his love in the heavenly world.",
+          "author": "Sarah Edwards",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-27",
+          "excerpt": false
+        }
+      ],
+      "short": "Cross of Grace · Chaska"
     },
     {
       "church": "Cornerstone Community Church",
