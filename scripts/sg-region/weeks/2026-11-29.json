@@ -9,56 +9,51 @@
   },
   "sermons": [
     {
-      "church": "Cross of Grace Church",
-      "city": "Chaska",
-      "state": "MN",
-      "preacher": "Rick Gamash",
-      "title": "Ruth in Review",
-      "ref": "Ephesians 3:14-21",
-      "url": "/SGchurch/CrossOfGraceChaska/sermons/ruth-in-review-2026-11-29.html",
+      "church": "Center Church of Star",
+      "city": "Star",
+      "state": "ID",
+      "preacher": "Jeff Palen",
+      "title": "The Genealogy of Hope",
+      "ref": "Matthew 1:1-17",
+      "url": "/SGchurch/CenterChurchStar/sermons/the-genealogy-of-hope-2026-11-29.html",
       "lines": [
         {
-          "text": "He didn't do that just so that we could be forgiven and delivered from God's wrath and saved from hell. Glorious as all that is, he did it so that we could be filled with all the fullness of God here, now, in this life today.",
-          "anchor": "unit-3"
+          "text": "Jesus's family heritage was messy, but it highlighted something very particular. It showed, and it reminds of God's ability to make a straight line with a crooked stick.",
+          "anchor": "unit-19"
         },
         {
-          "text": "Christ's love is an ocean. Right? An infinite and dangerous and thrilling and beautiful ocean. And he wants us to get in and experience it.",
-          "anchor": "unit-17"
+          "text": "And we can answer that with one word, and that is the first theme of our Advent season. It's hope. That word is not always what we expect. It's about waiting, but waiting while trusting.",
+          "anchor": "unit-36"
         },
         {
-          "text": "It was for me. And what does it mean that Christ loved me and gave himself up for me? It means he paid the highest price possible by going to the depths in order to give me the greatest gift possible.",
-          "anchor": "unit-25"
+          "text": "Christ comes not to the worthy, but Christ comes to the unworthy. He enters the world of the weak, the undeserving, the unlikely, the unseen, and lays down his life He secures for them and for us what we all need: rescue from our sin, the very sin that wrecks a family line like this.",
+          "anchor": "unit-50"
         },
         {
-          "text": "I go back to this prayer and I'm reminded of how puny most of my prayers are. They're myopic, right? I tend to pray instinctively about my immediate needs.",
-          "anchor": "unit-3"
+          "text": "This is written down because it shows that God in his providence keeps his promises despite us. When men, when men are least likely to, or are the least likely to exceed or succeed, when they are the least expected to carry out his grand designs, God takes a special kind of joy and pleasure in showing his power amid our limitations and difficulties.",
+          "anchor": "unit-37"
         },
         {
-          "text": "By the power of his Spirit, he is turning our hearts more and more into a residence appropriate for him. He's cleaning, he's remodeling, he's repairing, he's expanding.",
-          "anchor": "unit-13"
+          "text": "Here we learn the book of genealogy is actually the story of our family. It tells how Jesus Christ, the Son of David, rules with all authority, and as the Son of Abraham, he moves through all of history and all the nations bringing those who trust in him into the family of promise, the family of hope.",
+          "anchor": "unit-55"
+        },
+        {
+          "text": "Scripture preserves this forever to show us that when we are weak, God is our strength. It is kept and written for those of us to find— who find that though we have been given everything, and though we have been preserved and though we are awfully gifted, we will falter.",
+          "anchor": "unit-46"
         }
       ],
       "external": [
         {
-          "text": "I confess freely that I do not recall in my preaching ministry having dealt with anything in the Scripture where I have been so conscious of my own inadequacy and inability as with this particular passage. I do not claim to be able to make authoritative statements, but by the grace of God, I regard it as a great privilege just to hold these things before you and to beseech you in a spirit of humility to look them and to ponder them and to pray about them with a desire to enter into that position where, coming face to face with God and the Lord Jesus through the Holy Spirit, we may well find ourselves to be speechless because of the transcendent glory with which we are confronted.",
-          "author": "Martyn Lloyd-Jones",
+          "text": "everybody has a plan until they— what? Get punched in the mouth",
+          "author": "Mike Tyson",
           "work": null,
           "attributed": true,
           "as_said": null,
-          "anchor": "unit-1",
-          "excerpt": false
-        },
-        {
-          "text": "I experienced a constant, clear, and lively sense of the heavenly sweetness of Christ's excellent and transcendent love, of his nearness to me and of my dearness to him, with an inexpressibly sweet calmness of soul and entire rest in him. I seemed to myself to perceive a glow of divine love come down from the heart of Christ in heaven into my heart in a constant stream, like a stream of sweet light. At the same time, my heart and soul all flowed out in love to Christ so that there seemed to be a constant flowing and reflowing of heavenly and divine love from Christ's heart to mine. And I appeared myself to float or swim in these bright, sweet beams of the love of Christ, like the moats swimming in the beams of the sun. I think that what I felt each minute during the continuance of the whole time was worth more than all the outward comfort and pleasure which I had enjoyed in my whole life put together. It was pure delight which fed and satisfied the soul. It was pleasure without the least thing or any interruption. It was sweetness my soul was lost It seemed to be all that my feeble frame could sustain of that fullness of joy which is felt by those who behold the face of Christ and share his love in the heavenly world.",
-          "author": "Sarah Edwards",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-27",
+          "anchor": "unit-2",
           "excerpt": false
         }
       ],
-      "short": "Cross of Grace · Chaska"
+      "short": "Center Church · Star"
     },
     {
       "church": "Providence Community Church",
@@ -144,51 +139,56 @@
       "short": "Providence · Lenexa"
     },
     {
-      "church": "Center Church of Star",
-      "city": "Star",
-      "state": "ID",
-      "preacher": "Jeff",
-      "title": "The Genealogy of Hope",
-      "ref": "Matthew 1:1-17",
-      "url": "/SGchurch/CenterChurchStar/sermons/the-genealogy-of-hope-2026-11-29.html",
+      "church": "Cross of Grace Church",
+      "city": "Chaska",
+      "state": "MN",
+      "preacher": "Rick Gamache",
+      "title": "Ruth in Review",
+      "ref": "Ephesians 3:14-21",
+      "url": "/SGchurch/CrossOfGraceChaska/sermons/ruth-in-review-2026-11-29.html",
       "lines": [
         {
-          "text": "Jesus's family heritage was messy, but it highlighted something very particular. It showed, and it reminds of God's ability to make a straight line with a crooked stick.",
-          "anchor": "unit-19"
+          "text": "He didn't do that just so that we could be forgiven and delivered from God's wrath and saved from hell. Glorious as all that is, he did it so that we could be filled with all the fullness of God here, now, in this life today.",
+          "anchor": "unit-3"
         },
         {
-          "text": "And we can answer that with one word, and that is the first theme of our Advent season. It's hope. That word is not always what we expect. It's about waiting, but waiting while trusting.",
-          "anchor": "unit-36"
+          "text": "Christ's love is an ocean. Right? An infinite and dangerous and thrilling and beautiful ocean. And he wants us to get in and experience it.",
+          "anchor": "unit-17"
         },
         {
-          "text": "Christ comes not to the worthy, but Christ comes to the unworthy. He enters the world of the weak, the undeserving, the unlikely, the unseen, and lays down his life He secures for them and for us what we all need: rescue from our sin, the very sin that wrecks a family line like this.",
-          "anchor": "unit-50"
+          "text": "It was for me. And what does it mean that Christ loved me and gave himself up for me? It means he paid the highest price possible by going to the depths in order to give me the greatest gift possible.",
+          "anchor": "unit-25"
         },
         {
-          "text": "This is written down because it shows that God in his providence keeps his promises despite us. When men, when men are least likely to, or are the least likely to exceed or succeed, when they are the least expected to carry out his grand designs, God takes a special kind of joy and pleasure in showing his power amid our limitations and difficulties.",
-          "anchor": "unit-37"
+          "text": "I go back to this prayer and I'm reminded of how puny most of my prayers are. They're myopic, right? I tend to pray instinctively about my immediate needs.",
+          "anchor": "unit-3"
         },
         {
-          "text": "Here we learn the book of genealogy is actually the story of our family. It tells how Jesus Christ, the Son of David, rules with all authority, and as the Son of Abraham, he moves through all of history and all the nations bringing those who trust in him into the family of promise, the family of hope.",
-          "anchor": "unit-55"
-        },
-        {
-          "text": "Scripture preserves this forever to show us that when we are weak, God is our strength. It is kept and written for those of us to find— who find that though we have been given everything, and though we have been preserved and though we are awfully gifted, we will falter.",
-          "anchor": "unit-46"
+          "text": "By the power of his Spirit, he is turning our hearts more and more into a residence appropriate for him. He's cleaning, he's remodeling, he's repairing, he's expanding.",
+          "anchor": "unit-13"
         }
       ],
       "external": [
         {
-          "text": "everybody has a plan until they— what? Get punched in the mouth",
-          "author": "Mike Tyson",
+          "text": "I confess freely that I do not recall in my preaching ministry having dealt with anything in the Scripture where I have been so conscious of my own inadequacy and inability as with this particular passage. I do not claim to be able to make authoritative statements, but by the grace of God, I regard it as a great privilege just to hold these things before you and to beseech you in a spirit of humility to look them and to ponder them and to pray about them with a desire to enter into that position where, coming face to face with God and the Lord Jesus through the Holy Spirit, we may well find ourselves to be speechless because of the transcendent glory with which we are confronted.",
+          "author": "Martyn Lloyd-Jones",
           "work": null,
           "attributed": true,
           "as_said": null,
-          "anchor": "unit-2",
+          "anchor": "unit-1",
+          "excerpt": false
+        },
+        {
+          "text": "I experienced a constant, clear, and lively sense of the heavenly sweetness of Christ's excellent and transcendent love, of his nearness to me and of my dearness to him, with an inexpressibly sweet calmness of soul and entire rest in him. I seemed to myself to perceive a glow of divine love come down from the heart of Christ in heaven into my heart in a constant stream, like a stream of sweet light. At the same time, my heart and soul all flowed out in love to Christ so that there seemed to be a constant flowing and reflowing of heavenly and divine love from Christ's heart to mine. And I appeared myself to float or swim in these bright, sweet beams of the love of Christ, like the moats swimming in the beams of the sun. I think that what I felt each minute during the continuance of the whole time was worth more than all the outward comfort and pleasure which I had enjoyed in my whole life put together. It was pure delight which fed and satisfied the soul. It was pleasure without the least thing or any interruption. It was sweetness my soul was lost It seemed to be all that my feeble frame could sustain of that fullness of joy which is felt by those who behold the face of Christ and share his love in the heavenly world.",
+          "author": "Sarah Edwards",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-27",
           "excerpt": false
         }
       ],
-      "short": "Center Church · Star"
+      "short": "Cross of Grace · Chaska"
     },
     {
       "church": "Cornerstone Community Church",
