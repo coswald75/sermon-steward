@@ -3,11 +3,94 @@
   "region": "/SGchurch/MidwestNorthwest",
   "region_name": "Sovereign Grace Midwest/Northwest",
   "feature": {
-    "text": "A small stone becomes a mountain and fills the earth. That's what Isaiah 2 is talking about.",
-    "preacher": "Chris Oswald",
-    "church": "Providence Community Church"
+    "text": "If you're in Christ Jesus, God the eternal Son, through whom and for whom all things were created, he is your life.",
+    "preacher": "Josh Montague",
+    "church": "Cornerstone Community Church"
   },
   "sermons": [
+    {
+      "church": "Cornerstone Community Church",
+      "city": "Burnsville",
+      "state": "MN",
+      "preacher": "Josh Montague",
+      "title": "Pleasurable Commands",
+      "ref": "Colossians 3:15–17",
+      "url": "/SGchurch/CornerstoneBurnsville/sermons/pleasurable-commands-colossians-3-15-17-2026-11-29.html",
+      "lines": [
+        {
+          "text": "Gratitude, being thankful, being a thankful person, results in a peaceful, rich life joyfully lived under Jesus' reign.",
+          "anchor": "unit-39"
+        },
+        {
+          "text": "The Christian's allegiance is not ultimately to a political state or a king, king, the Christian's allegiance is ultimately to the Lord Jesus Christ.",
+          "anchor": "unit-19"
+        },
+        {
+          "text": "Jesus is in control whether you acknowledge and submit to it or not. So the best thing for you to do is to let his peace rule in your hearts.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "Jesus secured a greater peace than any government can ever bring. His death made peace between God and man, and he gives that peace as a gift to his people.",
+          "anchor": "unit-21"
+        },
+        {
+          "text": "The Roman Empire worshiped and followed Caesar as lord, Jesus' disciples claim that he is Lord of Lords and King of Kings.",
+          "anchor": "unit-18"
+        },
+        {
+          "text": "If you're in Christ Jesus, God the eternal Son, through whom and for whom all things were created, he is your life.",
+          "anchor": "unit-54"
+        }
+      ],
+      "external": [
+        {
+          "text": "the period in the history of the world during which the condition of the human race was most happy and prosperous",
+          "author": "Edward Gibbon",
+          "work": "The Decline and Fall of the Roman Empire",
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-15",
+          "excerpt": false
+        },
+        {
+          "text": "the empire was the wealthiest, the most formidable, the most terrifying state that had ever existed, a state that repeatedly made a show of its invincibility so that even its enemies came to believe it could never be defeated",
+          "author": "Tom Holland",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-16",
+          "excerpt": false
+        },
+        {
+          "text": "when Christ rules in the heart, his peace will rule in the fellowship",
+          "author": "Dick Lucas",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-23",
+          "excerpt": false
+        },
+        {
+          "text": "whatever disagreements or mutual suspicions occur in the church, they are to be dealt with at the deepest level by all parties, allowing the fact of their unity in Christ to settle the issue in their hearts. The Pax Christiana is to prevail in the church as the Pax Romana did in the world of Paul's day.",
+          "author": "N.T. Wright",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-27",
+          "excerpt": false
+        },
+        {
+          "text": "an unthankful person is a monster in nature, a paradox in Christianity. He is the scorn of heaven and the plague of the earth. An ungrateful man never does well except in one thing, that is, when he dies.",
+          "author": "Thomas Watson",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-38",
+          "excerpt": false
+        }
+      ],
+      "short": "Cornerstone · Burnsville"
+    },
     {
       "church": "Providence Community Church",
       "city": "Lenexa",
@@ -92,6 +175,58 @@
       "short": "Providence · Lenexa"
     },
     {
+      "church": "Grace Life Church",
+      "city": "Hastings",
+      "state": "NE",
+      "preacher": "Garrett Watkins",
+      "title": "Jesus: Our Prophet, Priest and King",
+      "ref": "Hebrews 1:1-4",
+      "url": "/SGchurch/GraceLifeHastings/sermons/jesus-our-prophet-priest-and-king-2026-11-29.html",
+      "lines": [
+        {
+          "text": "Jesus, after his atonement for sins, he took a seat. He sits because his work is finished. His sacrifice needs no supplement. It needs no repetition because the debt has been paid.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "Underneath all of that, grumbling and complaining is saying that God hasn't given us what we think we deserve. We're saying when we complain that he isn't good enough or wise enough to trust with our lives.",
+          "anchor": "unit-3"
+        },
+        {
+          "text": "Jesus sits at the right hand of the Father offering intercession for you. Not past tense. Today, right now, presently in this moment, he is at the right hand of the Father offering mediation on your behalf.",
+          "anchor": "unit-26"
+        },
+        {
+          "text": "We are called to behold. We are called to marvel. This morning we are invited in by the author of Hebrews to witness the glory of God in the face of Jesus Christ.",
+          "anchor": "unit-11"
+        },
+        {
+          "text": "He invites you to his throne with confidence. You can approach the throne of grace. You can find mercy in your time of need, and you can do it with confidence because Jesus is seated next to the Father on the throne.",
+          "anchor": "unit-27"
+        }
+      ],
+      "external": [
+        {
+          "text": "it is by beholding the glory of Christ by faith that we are spiritually edified, and built up in this world",
+          "author": "John Owen",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-13",
+          "excerpt": false
+        },
+        {
+          "text": "if I could hear Christ praying for me in the next room, I would not fear a million enemies",
+          "author": "Robert Murray M'Cheyne",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-29",
+          "excerpt": false
+        }
+      ],
+      "short": "Grace Life · Hastings"
+    },
+    {
       "church": "Emmaus Road Church",
       "city": "Bozeman",
       "state": "MT",
@@ -160,58 +295,6 @@
         }
       ],
       "short": "Emmaus Rd · Bozeman"
-    },
-    {
-      "church": "Grace Life Church",
-      "city": "Hastings",
-      "state": "NE",
-      "preacher": "Garrett Watkins",
-      "title": "Jesus: Our Prophet, Priest and King",
-      "ref": "Hebrews 1:1-4",
-      "url": "/SGchurch/GraceLifeHastings/sermons/jesus-our-prophet-priest-and-king-2026-11-29.html",
-      "lines": [
-        {
-          "text": "Jesus, after his atonement for sins, he took a seat. He sits because his work is finished. His sacrifice needs no supplement. It needs no repetition because the debt has been paid.",
-          "anchor": "unit-25"
-        },
-        {
-          "text": "Underneath all of that, grumbling and complaining is saying that God hasn't given us what we think we deserve. We're saying when we complain that he isn't good enough or wise enough to trust with our lives.",
-          "anchor": "unit-3"
-        },
-        {
-          "text": "Jesus sits at the right hand of the Father offering intercession for you. Not past tense. Today, right now, presently in this moment, he is at the right hand of the Father offering mediation on your behalf.",
-          "anchor": "unit-26"
-        },
-        {
-          "text": "We are called to behold. We are called to marvel. This morning we are invited in by the author of Hebrews to witness the glory of God in the face of Jesus Christ.",
-          "anchor": "unit-11"
-        },
-        {
-          "text": "He invites you to his throne with confidence. You can approach the throne of grace. You can find mercy in your time of need, and you can do it with confidence because Jesus is seated next to the Father on the throne.",
-          "anchor": "unit-27"
-        }
-      ],
-      "external": [
-        {
-          "text": "it is by beholding the glory of Christ by faith that we are spiritually edified, and built up in this world",
-          "author": "John Owen",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-13",
-          "excerpt": false
-        },
-        {
-          "text": "if I could hear Christ praying for me in the next room, I would not fear a million enemies",
-          "author": "Robert Murray M'Cheyne",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-29",
-          "excerpt": false
-        }
-      ],
-      "short": "Grace Life · Hastings"
     }
   ]
 }
