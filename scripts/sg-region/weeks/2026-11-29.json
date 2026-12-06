@@ -3,120 +3,58 @@
   "region": "/SGchurch/MidwestNorthwest",
   "region_name": "Sovereign Grace Midwest/Northwest",
   "feature": {
-    "text": "A small stone becomes a mountain and fills the earth. That's what Isaiah 2 is talking about.",
-    "preacher": "Chris Oswald",
-    "church": "Providence Community Church"
+    "text": "Only God can reverse the curse of sin and only man can represent man before God. That's why our hope is the God-Man.",
+    "preacher": "Dave York",
+    "church": "Covenant Life Fellowship"
   },
   "sermons": [
     {
-      "church": "Emmaus Road Church",
-      "city": "Sioux Falls",
-      "state": "SD",
-      "preacher": "Ryan Chase",
-      "title": "I Will Come Again",
-      "ref": "John 14:1-3",
-      "url": "/SGchurch/EmmausRoadSiouxFalls/sermons/i-will-come-again-john-14-1-3-2026-11-29.html",
+      "church": "Covenant Life Fellowship",
+      "city": "Roseburg",
+      "state": "OR",
+      "preacher": "Dave York",
+      "title": "Advent Week 1: Hope",
+      "ref": "Genesis 3:15",
+      "url": "/SGchurch/CovenantLifeRoseburg/sermons/advent-week-1-hope-2026-11-29.html",
       "lines": [
         {
-          "text": "The promise of Jesus' second coming will steady your heart and sustain your faith, will steady your heart and sustain your faith through every joy and every sorrow until he returns.",
-          "anchor": "unit-14"
+          "text": "Biblical hope is a confident expectation because of who God is and what God has promised.",
+          "anchor": "unit-9"
         },
         {
-          "text": "Jesus is claiming that he himself is the proper object of their faith and their devotion, of their hope and their worship and their prayers. He and the Father are one.",
-          "anchor": "unit-10"
+          "text": "Let's not make our hope smaller than God's promises.",
+          "anchor": "unit-28"
         },
         {
-          "text": "He now serves as your great high priest, not offering repeated sacrifices like the priests in the temple had to do day after day after day, because the blood of bulls and goats could never suffice for the sins of man. He has offered himself once for all.",
-          "anchor": "unit-25"
+          "text": "Only God can reverse the curse of sin and only man can represent man before God. That's why our hope is the God-Man.",
+          "anchor": "unit-35"
         },
         {
-          "text": "Just thinking about how good it's going to be, you start to experience a taste of that joy right now and the Holy Spirit gives you this feeling foretaste of heaven.",
+          "text": "Friends, we live between 2 advents. I call it the now and not yet, or the first coming of Jesus and the second coming of Jesus.",
           "anchor": "unit-55"
-        },
-        {
-          "text": "Staying awake is not a matter of watching for signs or guessing the hour. Staying awake is a moral thing. It's a moral readiness.",
-          "anchor": "unit-59"
-        },
-        {
-          "text": "Jesus came the first time to die. And though he came briefly, his departure was purposeful and necessary. If he did not die, and rise again to reign. There would be no salvation for you.",
-          "anchor": "unit-34"
         }
       ],
       "external": [
         {
-          "text": "it's the most wonderful time of the year. It's the hap-happiest season of all.",
-          "author": "Andy Williams",
+          "text": "the good thing about each year is there's a hope of the wind always blowing from another direction",
+          "author": "Mike Keller's uncle",
           "work": null,
           "attributed": true,
           "as_said": null,
-          "anchor": "unit-4",
+          "anchor": "transcript",
           "excerpt": false
         },
         {
-          "text": "oh, holy humility, you made the Son of God descend into the womb of the Virgin Mary.",
-          "author": "Augustine",
-          "work": null,
+          "text": "I'm not afraid of death, but I am afraid of dying. The process by which one dies can be excruciating, and that scares me, but not death.",
+          "author": "John Piper",
+          "work": "recent interview at conference",
           "attributed": true,
           "as_said": null,
-          "anchor": "unit-23",
-          "excerpt": false
-        },
-        {
-          "text": "that Christ should clothe Himself with our flesh, a piece of that earth that we tread upon. I mean, we are made from dust and to dust we will return. Oh, infinite humility! Christ's taking on our flesh was one of the lowest steps of His humiliation. He humbled Himself more in lying in the virgin's womb than in hanging upon the cross.",
-          "author": "Thomas Watson",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-23",
-          "excerpt": false
-        },
-        {
-          "text": "when Jesus said, I am going to prepare a place for you, We should not think of him returning to heaven and having arrived there, setting about the construction of rooms, let alone mansions, for his disciples to occupy, a task he has now been occupied with for some 2,000 years.",
-          "author": "Colin Crews (as given in the manuscript; commentary)",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-33",
-          "excerpt": false
-        },
-        {
-          "text": "God's Son came once to begin His kingdom. He will come again to complete it. Christ's first coming accomplished redemption by His sacrifice. His second coming will finish the application of redemption and start the new age of glory.",
-          "author": "Joel Beeke",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-40",
-          "excerpt": false
-        },
-        {
-          "text": "the millennium is a 1,000-year period of peace that Christians love to fight about.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-42",
-          "excerpt": false
-        },
-        {
-          "text": "at the appointed time known only to God, Jesus Christ will return to the earth in power and glory as judge and king to whom every knee will bow. Christ's personal, physical, and visible return is the blessed hope of all who trust in him.",
-          "author": "Our statement of faith (the church's statement of faith)",
-          "work": "church statement of faith",
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-43",
-          "excerpt": false
-        },
-        {
-          "text": "it was not so much for man to die, but for God to become man was the wonder of humility",
-          "author": "Thomas Watson",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-23",
+          "anchor": "unit-54",
           "excerpt": false
         }
       ],
-      "short": "Emmaus Rd · Sioux Falls"
+      "short": "Covenant Life · Roseburg"
     },
     {
       "church": "Providence Community Church",
@@ -247,6 +185,116 @@
         }
       ],
       "short": "Center Church · Star"
+    },
+    {
+      "church": "Emmaus Road Church",
+      "city": "Sioux Falls",
+      "state": "SD",
+      "preacher": "Ryan Chase",
+      "title": "I Will Come Again",
+      "ref": "John 14:1-3",
+      "url": "/SGchurch/EmmausRoadSiouxFalls/sermons/i-will-come-again-john-14-1-3-2026-11-29.html",
+      "lines": [
+        {
+          "text": "The promise of Jesus' second coming will steady your heart and sustain your faith, will steady your heart and sustain your faith through every joy and every sorrow until he returns.",
+          "anchor": "unit-14"
+        },
+        {
+          "text": "Jesus is claiming that he himself is the proper object of their faith and their devotion, of their hope and their worship and their prayers. He and the Father are one.",
+          "anchor": "unit-10"
+        },
+        {
+          "text": "He now serves as your great high priest, not offering repeated sacrifices like the priests in the temple had to do day after day after day, because the blood of bulls and goats could never suffice for the sins of man. He has offered himself once for all.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "Just thinking about how good it's going to be, you start to experience a taste of that joy right now and the Holy Spirit gives you this feeling foretaste of heaven.",
+          "anchor": "unit-55"
+        },
+        {
+          "text": "Staying awake is not a matter of watching for signs or guessing the hour. Staying awake is a moral thing. It's a moral readiness.",
+          "anchor": "unit-59"
+        },
+        {
+          "text": "Jesus came the first time to die. And though he came briefly, his departure was purposeful and necessary. If he did not die, and rise again to reign. There would be no salvation for you.",
+          "anchor": "unit-34"
+        }
+      ],
+      "external": [
+        {
+          "text": "it's the most wonderful time of the year. It's the hap-happiest season of all.",
+          "author": "Andy Williams",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-4",
+          "excerpt": false
+        },
+        {
+          "text": "oh, holy humility, you made the Son of God descend into the womb of the Virgin Mary.",
+          "author": "Augustine",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-23",
+          "excerpt": false
+        },
+        {
+          "text": "that Christ should clothe Himself with our flesh, a piece of that earth that we tread upon. I mean, we are made from dust and to dust we will return. Oh, infinite humility! Christ's taking on our flesh was one of the lowest steps of His humiliation. He humbled Himself more in lying in the virgin's womb than in hanging upon the cross.",
+          "author": "Thomas Watson",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-23",
+          "excerpt": false
+        },
+        {
+          "text": "when Jesus said, I am going to prepare a place for you, We should not think of him returning to heaven and having arrived there, setting about the construction of rooms, let alone mansions, for his disciples to occupy, a task he has now been occupied with for some 2,000 years.",
+          "author": "Colin Crews (as given in the manuscript; commentary)",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-33",
+          "excerpt": false
+        },
+        {
+          "text": "God's Son came once to begin His kingdom. He will come again to complete it. Christ's first coming accomplished redemption by His sacrifice. His second coming will finish the application of redemption and start the new age of glory.",
+          "author": "Joel Beeke",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-40",
+          "excerpt": false
+        },
+        {
+          "text": "the millennium is a 1,000-year period of peace that Christians love to fight about.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-42",
+          "excerpt": false
+        },
+        {
+          "text": "at the appointed time known only to God, Jesus Christ will return to the earth in power and glory as judge and king to whom every knee will bow. Christ's personal, physical, and visible return is the blessed hope of all who trust in him.",
+          "author": "Our statement of faith (the church's statement of faith)",
+          "work": "church statement of faith",
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-43",
+          "excerpt": false
+        },
+        {
+          "text": "it was not so much for man to die, but for God to become man was the wonder of humility",
+          "author": "Thomas Watson",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-23",
+          "excerpt": false
+        }
+      ],
+      "short": "Emmaus Rd · Sioux Falls"
     },
     {
       "church": "Cross of Grace Church",
