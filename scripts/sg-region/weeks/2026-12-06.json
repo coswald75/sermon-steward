@@ -3,363 +3,11 @@
   "region": "/SGchurch/MidwestNorthwest",
   "region_name": "Sovereign Grace Midwest/Northwest",
   "feature": {
-    "text": "A weak faith standing on a solid Christ will hold. Strong faith standing on the foolishness of this world will fail.",
-    "preacher": "Chad Haygood",
-    "church": "Grace Life Church"
+    "text": "Christ has done it all. He's won it all. Freely come, freely come, freely come.",
+    "preacher": "Dan Birkholz",
+    "church": "Cross of Grace Church Chaska"
   },
   "sermons": [
-    {
-      "church": "Center Church of Star",
-      "city": "Star",
-      "state": "ID",
-      "preacher": "Jeff Palen",
-      "title": "Center Church Star | December 6, 2026",
-      "ref": "Matthew 1:18-25",
-      "url": "/SGchurch/CenterChurchStar/sermons/center-church-star-december-6-2026-2026-12-06.html",
-      "lines": [
-        {
-          "text": "Then in a far greater sense, what does Jesus then do? It's that Jesus will take all, all of his people will be those who were once not his. And he will love them always and forever as his.",
-          "anchor": "unit-42"
-        },
-        {
-          "text": "For that which he has not assumed, meaning anything he has not taken on himself, he has not healed. The incarnation of God the Son was about taking all of what it means to be human, all of what it means to be human, all that needs to be redeemed so that it can be given not a moment of rest, but peace.",
-          "anchor": "unit-47"
-        },
-        {
-          "text": "Joseph, in his anguish, had his battles start or stop by the truth of God acting. All his fears, all that substance gave him substance for his fears was annihilated when he recognized and was told that God was acting.",
-          "anchor": "unit-35"
-        },
-        {
-          "text": "Fear grows in the petri dish of what might be true, but Joseph knows what is true now. Fear leaves when the truth exposes the lie.",
-          "anchor": "unit-37"
-        },
-        {
-          "text": "Peace is bigger than Joseph, and it's bigger than us. And if we look at what he's actually doing, He's doing something, and God is doing something that probably he's not even aware of.",
-          "anchor": "unit-41"
-        },
-        {
-          "text": "And I think it's important for us to understand that apart from God's intervention, this is the only place that Joseph or any of us can really run to. Without rescue, the most we can ever really hope for is maybe a moment or two of rest.",
-          "anchor": "unit-17"
-        }
-      ],
-      "external": [
-        {
-          "text": "Jesus is the reason for the season.",
-          "author": "the familiar rhyme that was very popular when I was younger",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-6",
-          "excerpt": false
-        },
-        {
-          "text": "For that which he has not assumed, meaning anything he has not taken on himself, he has not healed.",
-          "author": "Gregory, a very old, dead Christian",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-47",
-          "excerpt": false
-        },
-        {
-          "text": "the Word became flesh and, what? Dwelt among us. And we have seen His glory, glory as of the only Son from the Father, full of grace and truth.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "John speaks of Him",
-          "anchor": "unit-34",
-          "excerpt": false
-        },
-        {
-          "text": "he emptied himself by taking on the form of a servant, being born in the likeness of men",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "Paul says",
-          "anchor": "unit-34",
-          "excerpt": false
-        },
-        {
-          "text": "pops out of nowhere on the highway like Michael Landon in the '80s",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-45",
-          "excerpt": false
-        },
-        {
-          "text": "we do not have a high priest who is unable to sympathize with our weakness, but one who in every respect has been tempted as we are, yet without sin",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "The author of Hebrews reminds us",
-          "anchor": "unit-48",
-          "excerpt": false
-        }
-      ],
-      "short": "Center Church · Star"
-    },
-    {
-      "church": "Cross of Grace Church",
-      "city": "Chaska",
-      "state": "MN",
-      "preacher": "Dan Birkholz",
-      "title": "Who Is This King?",
-      "ref": "Psalm 24:1-10",
-      "url": "/SGchurch/CrossOfGraceChaska/sermons/who-is-this-king-psalm-24-1-10-2026-12-06.html",
-      "lines": [
-        {
-          "text": "His righteousness makes me fit for fellowship with God, but his grace empowers my transformation as I fellowship with God.",
-          "anchor": "unit-14"
-        },
-        {
-          "text": "So, if you feel tempted by every lesser thing, if you feel overcome by various griefs and pains, consider Psalm 24 and behold this King of Glory.",
-          "anchor": "unit-2"
-        },
-        {
-          "text": "It's a season that pulls our hearts in various directions. It's a blur of the seasonal marketing. And if it's not the blur of the seasonal marketing, for others it might be the blur of the seasonal pain and grief that we face during this Christmas season.",
-          "anchor": "unit-1"
-        },
-        {
-          "text": "Have we set up a pantheon within? And if we have, we must hear what the author is saying. He's saying every other idol must fall before Yahweh God.",
-          "anchor": "unit-7"
-        },
-        {
-          "text": "So, who is this King of Glory? As we've seen, he's our unrivaled Creator. He's our gracious Savior. He's our forever victor. But when it comes down to it, he's just simply everything. He's everything.",
-          "anchor": "unit-25"
-        },
-        {
-          "text": "The one who came from the cradle to the cross. He lived the perfect life to establish for us a perfect righteousness so that in the laying down of His perfect life, He may deal with our sins on one hand and grant us a righteousness not of our own on the other hand.",
-          "anchor": "unit-12"
-        }
-      ],
-      "external": [],
-      "short": "Cross of Grace · Chaska"
-    },
-    {
-      "church": "Covenant Life Fellowship",
-      "city": "Roseburg",
-      "state": "OR",
-      "preacher": "Dave York",
-      "title": "Advent Week 2: Peace",
-      "ref": "Isaiah 9:6–7",
-      "url": "/SGchurch/CovenantLifeRoseburg/sermons/advent-week-2-peace-isaiah-9-6-7-2026-12-06.html",
-      "lines": [
-        {
-          "text": "He simply hasn't given us instructions on how to find peace. Peace. Oh no, no, no, no. He's done something so much better. He's given us his own Son who is the Prince of Peace. A King who can rule and reign over our troubled hearts. A King who is the source of peace.",
-          "anchor": "unit-37"
-        },
-        {
-          "text": "For the Christian, the peace we're gonna talk about this morning is the baseline, like the foundational peace of where everything else begins. So, if you wanna put it this way, it's the floor, it's the bottom level level of what we have for peace. But there's no ceiling. For the rest of the world, there is no bottom floor. It's a chasm because there is no peace.",
-          "anchor": "unit-8"
-        },
-        {
-          "text": "Jesus Christ, our Prince of Peace, came to restore the peace that sin shattered. I'll say that one more time. Jesus Christ, our Prince of Peace, came to restore the peace that sin shattered.",
-          "anchor": "unit-7"
-        },
-        {
-          "text": "By nature, we're not at peace with God. We're enemies of God. That's our nature.",
-          "anchor": "unit-19"
-        },
-        {
-          "text": "When we have faith in Jesus, when we trust in Jesus and what he's accomplished for us, God forgives us of our sins, credits Jesus' perfect obedience to us, meaning we're just as if we never sinned, but we're more righteous than we could ever imagine, and God gives us peace with him. We're no longer enemies of God. We're beloved children of God. We're at peace with God.",
-          "anchor": "unit-43"
-        }
-      ],
-      "external": [
-        {
-          "text": "the world believes peace is when the rest of the world is reloading. It's that moment of just everything's quiet except for loading our guns again for another firing shot.",
-          "author": "Billy Graham",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-4",
-          "excerpt": false
-        },
-        {
-          "text": "looking for love in all the wrong places",
-          "author": "the old song",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-6",
-          "excerpt": false
-        },
-        {
-          "text": "He is the Prince of Peace. As a king, he preserves the peace, commands peace. Nay, he creates peace in his kingdom. He is our peace, and it is his peace that both keeps the hearts of his people and rules in them. He is not only a peaceable prince, his reign is peaceable. But he is the author and giver of all good, all that peace which is present— is the present and future bliss of his subjects. That it shall be a peaceable government, agreeable to his character as the Prince of Peace. He shall rule by love, shall rule in men's hearts, so that wherever his government is, there shall be peace. And as his government increases, the peace shall increase. There shall be no end to the increase of his government, and it shall be still growing, no end of the increase of the peace of it, for the happiness of the subjects of this kingdom shall last to eternity and perhaps shall be progressive forever.",
-          "author": "Matthew Henry",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-34",
-          "excerpt": false
-        },
-        {
-          "text": "The effect of righteousness, meaning the fruit of this son's righteousness, will be peace. And the result of righteousness, quietness and trust forever.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "Isaiah chapter 32",
-          "anchor": "unit-32",
-          "excerpt": false
-        }
-      ],
-      "short": "Covenant Life · Roseburg"
-    },
-    {
-      "church": "Cornerstone Community Church",
-      "city": "Burnsville",
-      "state": "MN",
-      "preacher": "Rick Gamache",
-      "title": "Provoked by a City Full of Idols",
-      "ref": "Acts 17:16-34",
-      "url": "/SGchurch/CornerstoneBurnsville/sermons/provoked-by-a-city-full-of-idols-acts-17-16-34-2026-12-06.html",
-      "lines": [
-        {
-          "text": "The gospel is the one message that addresses all cultures, exposes all idols, and drives out the darkness of all lies with the light of truth.",
-          "anchor": "unit-12"
-        },
-        {
-          "text": "Paul was provoked not only because he lived for God's glory, though that was certainly the main reason he was so affected, but he was also greatly distressed because of his compassion for men and women living in direct defiance of God and so facing God's terrible judgment.",
-          "anchor": "unit-15"
-        },
-        {
-          "text": "To be in the world and not of the world takes skillful balance. To affect people who are of the world with the unchanging message of the gospel without becoming of the world ourselves takes skillful balance. In fact, it takes, it takes a miracle of wisdom from the Spirit.",
-          "anchor": "unit-22"
-        },
-        {
-          "text": "It's a forest of idols. And you know what? They're attractive. And not only that, but ours is a culture where elements of Epicureanism and Stoicism remain.",
-          "anchor": "unit-11"
-        },
-        {
-          "text": "Retreat is when fear of not being of the world, our culture, rules us to the point that we actually withdraw completely from the world, which is not what Jesus intends, or he would have prayed a very different prayer.",
-          "anchor": "unit-20"
-        }
-      ],
-      "external": [
-        {
-          "text": "a veritable forest of idols",
-          "author": "One commentator",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-8",
-          "excerpt": false
-        },
-        {
-          "text": "Our Lord attracted sinners because he was different. They drew near to him because they felt that there was something different about him. And the world always expects us to be different. This idea that you're going to win people to the Christian faith by showing them that after all you are remarkably like them is theologically and psychologically a blunder.",
-          "author": "Martyn Lloyd-Jones Pastoral hero, one of the great preachers of the 20th century",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-28",
-          "excerpt": false
-        },
-        {
-          "text": "I've read one author lately who called it ex-Christian, not just post-Christian, ex-Christian.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "one author",
-          "anchor": "unit-11",
-          "excerpt": false
-        }
-      ],
-      "short": "Cornerstone · Burnsville"
-    },
-    {
-      "church": "Grace Life Church",
-      "city": "Hastings",
-      "state": "NE",
-      "preacher": "Chad Haygood",
-      "title": "Something To Stand On",
-      "ref": "Ephesians 4:29; Isaiah 6:5-7",
-      "url": "/SGchurch/GraceLifeHastings/sermons/something-to-stand-on-2026-12-06.html",
-      "lines": [
-        {
-          "text": "God calls shaken people like Ahaz, like Jerusalem, and like us. He calls us to stand firm in faith, and he gives himself for us to stand on.",
-          "anchor": "unit-27"
-        },
-        {
-          "text": "We didn't ask for him, we weren't looking, We had our own rival armies lined up, we had our own plans schemed, and God came anyway. The Son of God took on flesh, born of a virgin, God with us, and he lived the faithful life that Ahaz didn't.",
-          "anchor": "unit-61"
-        },
-        {
-          "text": "God isn't fooled by all of this pretend piety. He hears what's underneath it all. He sees the unbelief.",
-          "anchor": "unit-48"
-        },
-        {
-          "text": "God claims to be believed and he deserves to be believed. For first, he is God and being God, he cannot lie.",
-          "anchor": "unit-35"
-        },
-        {
-          "text": "A weak faith standing on a solid Christ will hold. Strong faith standing on the foolishness of this world will fail.",
-          "anchor": "unit-59"
-        },
-        {
-          "text": "What looks like a fire to us, like a blazing uncontrollable wildfire about to burn the place down, it may be just a smoking stick to God.",
-          "anchor": "unit-38"
-        }
-      ],
-      "external": [
-        {
-          "text": "God claims to be believed and he deserves to be believed. For first, he is God and being God, he cannot lie.",
-          "author": "Spurgeon",
-          "work": "Sermon on Isaiah 7:9 (title not given)",
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-35",
-          "excerpt": false
-        },
-        {
-          "text": "God helps those who help themselves",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-47",
-          "excerpt": false
-        },
-        {
-          "text": "a secret disaffection to God is often disguised with the specious colors of respect to him, and those who are resolved that they will not trust God yet pretend that they will not tempt him.",
-          "author": "Matthew Henry",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-46",
-          "excerpt": false
-        },
-        {
-          "text": "Come thou long expected Jesus, born to set thy people free from Our fears and sins release us, let us find our rest in thee. Israel's strength and consolation, hope of all the earth thou art. Dear desire of every nation, joy of every longing heart. Born thy people to deliver, born a child and yet a king, born to reign in us forever, now thy gracious kingdom bring. By thine own eternal Spirit, rule in all our hearts alone. By thine all-sufficient merit, raise us to thy glorious throne. Raise us to thy glorious throne.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "hymn/song",
-          "anchor": "unit-3",
-          "excerpt": false
-        },
-        {
-          "text": "Prophets promised long ago a king would come to bring us hope. And now a virgin bears a son. The time to save the world has come. Humble shepherds run in haste to see the one the angels praise. In cattle stall they find a girl who holds the hope of all. The world. Emmanuel has come to us, the Christ is born, alleluia! Our God made low to raise us Emmanuel has come to us. As he sleeps upon the hay, he holds the moon and stars in place. Though born an infant, he remains the sovereign God of endless days. Emmanuel has come to us, the Christ is born. Hallelujah! Our God made hope to raise us up. Emmanuel has come to us. For all our sins, one day he'll die to make us sons of God on high. Let every heart prepare him room. The promises have all come true. Emmanuel has come to us, the Christ is born, hallelujah! Our God made low to raise Amen.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "song/hymn",
-          "anchor": "unit-15",
-          "excerpt": false
-        },
-        {
-          "text": "On a starlit hillside, shepherds watched their sheep. Slowly David's city drifted off to sleep, but to this little town of no great renown, the Lord had a promise to keep. Prophets had foretold it, mighty King would come. Long-awaited ruler, God's anointed one. But the sovereign of all looked helpless and small as God gave the world his own Son. Who would have dreamed or ever foreseen that we could hold God in our hands? The giver of life was born in the night. Revealing God's glorious plan to save the world. Wondrous gift of heaven, Father sends Plan from time eternal, moved by holy love. He will carry our curse and death he'll reverse so we can be daughters and sons. And through the world of dreams, forever foresee that we can hold God in our hearts. Hands. The gift of life was born in the night, revealed beyond glorious friends. And who would have dreamed or ever perceived that we could hold God in our hands? The gift of life His horn in the night, revealing God's glorious plan to save the world.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "song/hymn",
-          "anchor": "unit-17",
-          "excerpt": false
-        }
-      ],
-      "short": "Grace Life · Hastings"
-    },
     {
       "church": "Providence Community Church",
       "city": "Lenexa",
@@ -453,6 +101,188 @@
       "short": "Providence · Lenexa"
     },
     {
+      "church": "Cross of Grace Church Chaska",
+      "city": "Chaska",
+      "state": "MN",
+      "preacher": "Dan Birkholz",
+      "title": "Who Is This King?",
+      "ref": "Psalm 24:1-10",
+      "url": "/SGchurch/CrossOfGraceChaska/sermons/who-is-this-king-psalm-24-1-10-2026-12-06.html",
+      "lines": [
+        {
+          "text": "His righteousness makes me fit for fellowship with God, but his grace empowers my transformation as I fellowship with God.",
+          "anchor": "unit-14"
+        },
+        {
+          "text": "The one who came from the cradle to the cross. He lived the perfect life to establish for us a perfect righteousness so that in the laying down of His perfect life, He may deal with our sins on one hand and grant us a righteousness not of our own on the other hand.",
+          "anchor": "unit-12"
+        },
+        {
+          "text": "May his victory become our clarity As we consider this King of Glory.",
+          "anchor": "unit-2"
+        },
+        {
+          "text": "Christ has done it all. He's won it all. Freely come, freely come, freely come.",
+          "anchor": "unit-16"
+        },
+        {
+          "text": "Jesus is leading us to a day where there will be no threat of evil, for justice will be perfectly realized, and we will be at complete rest forever with Christ.",
+          "anchor": "unit-22"
+        },
+        {
+          "text": "It's a season that pulls our hearts in various directions. It's a blur of the seasonal marketing. And if it's not the blur of the seasonal marketing, for others it might be the blur of the seasonal pain and grief that we face during this Christmas season.",
+          "anchor": "unit-1"
+        }
+      ],
+      "external": [],
+      "short": "Cross of Grace · Chaska"
+    },
+    {
+      "church": "Cornerstone Community Church",
+      "city": "Burnsville",
+      "state": "MN",
+      "preacher": "Rick Gamache",
+      "title": "Provoked by a City Full of Idols",
+      "ref": "Acts 17:16-34",
+      "url": "/SGchurch/CornerstoneBurnsville/sermons/provoked-by-a-city-full-of-idols-acts-17-16-34-2026-12-06.html",
+      "lines": [
+        {
+          "text": "The gospel is the one message that addresses all cultures, exposes all idols, and drives out the darkness of all lies with the light of truth.",
+          "anchor": "unit-12"
+        },
+        {
+          "text": "Paul was provoked because of his holiness and because of his love, his Christlikeness and his compassion.",
+          "anchor": "unit-15"
+        },
+        {
+          "text": "To affect people who are of the world with the unchanging message of the gospel without becoming of the world ourselves takes skillful balance.",
+          "anchor": "unit-22"
+        },
+        {
+          "text": "Paul does not water down the message of the gospel, and we cannot either. He never alters it, and he doesn't hold back the truth.",
+          "anchor": "unit-38"
+        }
+      ],
+      "external": [
+        {
+          "text": "a veritable forest of idols",
+          "author": "One commentator",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-8",
+          "excerpt": false
+        },
+        {
+          "text": "Our Lord attracted sinners because he was different. They drew near to him because they felt that there was something different about him. And the world always expects us to be different. This idea that you're going to win people to the Christian faith by showing them that after all you are remarkably like them is theologically and psychologically a blunder.",
+          "author": "Martyn Lloyd-Jones Pastoral hero, one of the great preachers of the 20th century",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-28",
+          "excerpt": false
+        },
+        {
+          "text": "I've read one author lately who called it ex-Christian, not just post-Christian, ex-Christian.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "one author",
+          "anchor": "unit-11",
+          "excerpt": false
+        }
+      ],
+      "short": "Cornerstone · Burnsville"
+    },
+    {
+      "church": "Grace Life Church",
+      "city": "Hastings",
+      "state": "NE",
+      "preacher": "Chad Haygood",
+      "title": "Something To Stand On",
+      "ref": "Ephesians 4:29; Isaiah 6:5-7",
+      "url": "/SGchurch/GraceLifeHastings/sermons/something-to-stand-on-2026-12-06.html",
+      "lines": [
+        {
+          "text": "We didn't ask for him, we weren't looking, We had our own rival armies lined up, we had our own plans schemed, and God came anyway.",
+          "anchor": "unit-61"
+        },
+        {
+          "text": "God calls shaken people like Ahaz, like Jerusalem, and like us. He calls us to stand firm in faith, and he gives himself for us to stand on.",
+          "anchor": "unit-27"
+        },
+        {
+          "text": "What looks like a fire to us, like a blazing uncontrollable wildfire about to burn the place down, it may be just a smoking stick to God.",
+          "anchor": "unit-38"
+        },
+        {
+          "text": "A weak faith standing on a solid Christ will hold. Strong faith standing on the foolishness of this world will fail.",
+          "anchor": "unit-59"
+        },
+        {
+          "text": "God isn't fooled by all of this pretend piety. He hears what's underneath it all. He sees the unbelief.",
+          "anchor": "unit-48"
+        }
+      ],
+      "external": [
+        {
+          "text": "God claims to be believed and he deserves to be believed. For first, he is God and being God, he cannot lie.",
+          "author": "Spurgeon",
+          "work": "Sermon on Isaiah 7:9 (title not given)",
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-35",
+          "excerpt": false
+        },
+        {
+          "text": "God helps those who help themselves",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-47",
+          "excerpt": false
+        },
+        {
+          "text": "a secret disaffection to God is often disguised with the specious colors of respect to him, and those who are resolved that they will not trust God yet pretend that they will not tempt him.",
+          "author": "Matthew Henry",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-46",
+          "excerpt": false
+        },
+        {
+          "text": "Come thou long expected Jesus, born to set thy people free from Our fears and sins release us, let us find our rest in thee. Israel's strength and consolation, hope of all the earth thou art. Dear desire of every nation, joy of every longing heart. Born thy people to deliver, born a child and yet a king, born to reign in us forever, now thy gracious kingdom bring. By thine own eternal Spirit, rule in all our hearts alone. By thine all-sufficient merit, raise us to thy glorious throne. Raise us to thy glorious throne.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "hymn/song",
+          "anchor": "unit-3",
+          "excerpt": false
+        },
+        {
+          "text": "Prophets promised long ago a king would come to bring us hope. And now a virgin bears a son. The time to save the world has come. Humble shepherds run in haste to see the one the angels praise. In cattle stall they find a girl who holds the hope of all. The world. Emmanuel has come to us, the Christ is born, alleluia! Our God made low to raise us Emmanuel has come to us. As he sleeps upon the hay, he holds the moon and stars in place. Though born an infant, he remains the sovereign God of endless days. Emmanuel has come to us, the Christ is born. Hallelujah! Our God made hope to raise us up. Emmanuel has come to us. For all our sins, one day he'll die to make us sons of God on high. Let every heart prepare him room. The promises have all come true. Emmanuel has come to us, the Christ is born, hallelujah! Our God made low to raise Amen.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "song",
+          "anchor": "unit-15",
+          "excerpt": false
+        },
+        {
+          "text": "On a starlit hillside, shepherds watched their sheep. Slowly David's city drifted off to sleep, but to this little town of no great renown, the Lord had a promise to keep. Prophets had foretold it, mighty King would come. Long-awaited ruler, God's anointed one. But the sovereign of all looked helpless and small as God gave the world his own Son. Who would have dreamed or ever foreseen that we could hold God in our hands? The giver of life was born in the night. Revealing God's glorious plan to save the world. Wondrous gift of heaven, Father sends Plan from time eternal, moved by holy love. He will carry our curse and death he'll reverse so we can be daughters and sons. And through the world of dreams, forever foresee that we can hold God in our hearts. Hands. The gift of life was born in the night, revealed beyond glorious friends. And who would have dreamed or ever perceived that we could hold God in our hands? The gift of life His horn in the night, revealing God's glorious plan to save the world.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "song",
+          "anchor": "unit-17",
+          "excerpt": false
+        }
+      ],
+      "short": "Grace Life · Hastings"
+    },
+    {
       "church": "Emmaus Road Church",
       "city": "Bozeman",
       "state": "MT",
@@ -462,12 +292,24 @@
       "url": "/SGchurch/EmmausRoadBozeman/sermons/the-greatest-gift-a-great-high-priest-2026-12-06.html",
       "lines": [
         {
-          "text": "Jesus is there still, holes in His hands, scar on His side, and saying, Father, here's my case. The sin has been paid for. The punishment for his sin has been borne. I have borne it myself.",
-          "anchor": "unit-35"
+          "text": "Jesus is coming into the courtroom and he's got a case. He's got a case. This is my case, Judge. In your faithfulness and in your justice, I want you to acquit him.",
+          "anchor": "unit-34"
         },
         {
-          "text": "The problem is that is so far from the gospel truth and so different from what is actually taking place where Jesus is interceding for us and is our advocate with the Father.",
-          "anchor": "unit-32"
+          "text": "He knows what you're experiencing. He knows the sorrow. He knows the grief. He knows the frustration. He knows the joys of the good things and the anger and sorrow of the wrong things. He became like one of us. He knows us.",
+          "anchor": "unit-21"
+        },
+        {
+          "text": "Jesus is better. What you have in Christ is better. I mean, better than your troubles and your sorrows that you had this past week. He's that much better. Don't give up on him.",
+          "anchor": "unit-26"
+        },
+        {
+          "text": "Jesus goes before the Father and He says, Father, in Your faithfulness and in Your justice, he must be forgiven.",
+          "anchor": "unit-33"
+        },
+        {
+          "text": "He is the perfect high priest because He can sympathize with your weakness. That means when you and I are feeling the challenges of trials and hardships, when we feel the pain of relational breakdowns and the tension when there is disagreement and there is animosity, when we experience the difficulties of dishonesty and injustice, when someone has hurt you, lied about you, wrongly accused you, All of life's sorrows and troubles. He knows what you are going through.",
+          "anchor": "unit-28"
         }
       ],
       "external": [
@@ -491,6 +333,145 @@
         }
       ],
       "short": "Emmaus Rd · Bozeman"
+    },
+    {
+      "church": "Center Church of Star",
+      "city": "Star",
+      "state": "ID",
+      "preacher": "Jeff Palen",
+      "title": "Center Church Star | December 6, 2026",
+      "ref": "Matthew 1:18-25",
+      "url": "/SGchurch/CenterChurchStar/sermons/center-church-star-december-6-2026-2026-12-06.html",
+      "lines": [
+        {
+          "text": "Jesus will take all, all of his people will be those who were once not his. And he will love them always and forever as his.",
+          "anchor": "unit-42"
+        },
+        {
+          "text": "For that which he has not assumed, meaning anything he has not taken on himself, he has not healed. The incarnation of God the Son was about taking all of what it means to be human, all of what it means to be human, all that needs to be redeemed so that it can be given not a moment of rest, but peace.",
+          "anchor": "unit-47"
+        },
+        {
+          "text": "Joseph, in his anguish, had his battles start or stop by the truth of God acting. All his fears, all that substance gave him substance for his fears was annihilated when he recognized and was told that God was acting.",
+          "anchor": "unit-35"
+        },
+        {
+          "text": "Fear grows in the petri dish of what might be true, but Joseph knows what is true now. Fear leaves when the truth exposes the lie.",
+          "anchor": "unit-37"
+        },
+        {
+          "text": "God being with us, is God acting in history. It is God stepping into history. As Paul says, he emptied himself by taking on the form of a servant, being born in the likeness of men.",
+          "anchor": "unit-34"
+        },
+        {
+          "text": "This is what peace in action really looks like. Not the absence of difficulty. It's not sort of when things chill out or get better.",
+          "anchor": "unit-39"
+        }
+      ],
+      "external": [
+        {
+          "text": "Jesus is the reason for the season.",
+          "author": "the familiar rhyme that was very popular when I was younger",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-6",
+          "excerpt": false
+        },
+        {
+          "text": "For that which he has not assumed, meaning anything he has not taken on himself, he has not healed.",
+          "author": "Gregory, a very old, dead Christian",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-47",
+          "excerpt": false
+        },
+        {
+          "text": "the Word became flesh and, what? Dwelt among us. And we have seen His glory, glory as of the only Son from the Father, full of grace and truth",
+          "author": "John",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-34",
+          "excerpt": false
+        }
+      ],
+      "short": "Center Church · Star"
+    },
+    {
+      "church": "Covenant Life Fellowship",
+      "city": "Roseburg",
+      "state": "OR",
+      "preacher": "Dave York",
+      "title": "Advent Week 2: Peace",
+      "ref": "Isaiah 9:6–7",
+      "url": "/SGchurch/CovenantLifeRoseburg/sermons/advent-week-2-peace-isaiah-9-6-7-2026-12-06.html",
+      "lines": [
+        {
+          "text": "Jesus came to live in our place, die in our place, be raised from the dead to make us right with God, to bring peace with with God. Listen, that's— that is the most important thing he did. Jesus did not come to make your life simply better. He didn't come to give you a wealthy life. He came to satisfy the relationship between you and God.",
+          "anchor": "unit-46"
+        },
+        {
+          "text": "He simply hasn't given us instructions on how to find peace. Peace. Oh no, no, no, no. He's done something so much better. He's given us his own Son who is the Prince of Peace. A King who can rule and reign over our troubled hearts. A King who is the source of peace. Who's the fountainhead of peace. Who is the maker of peace.",
+          "anchor": "unit-37"
+        },
+        {
+          "text": "For the Christian, the peace we're gonna talk about this morning is the baseline, like the foundational peace of where everything else begins. So, if you wanna put it this way, it's the floor, it's the bottom level level of what we have for peace. But there's no ceiling. For the rest of the world, there is no bottom floor. It's a chasm because there is no peace.",
+          "anchor": "unit-8"
+        },
+        {
+          "text": "Jesus Christ, our Prince of Peace, came to restore the peace that sin shattered.",
+          "anchor": "unit-7"
+        },
+        {
+          "text": "That's why, listen, for the Christian, the baseline of peace is such an important thing because the rest of the world will experience the exact same things you will experience, and you will do the same. You're not exempt. But there should be something different. The baseline for our peace is radically different than the rest of the world.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "Jesus isn't simply a peaceful king. He is a King who creates peace. And where his kingdom advances, the restoring work of his peace advances with it.",
+          "anchor": "unit-35"
+        }
+      ],
+      "external": [
+        {
+          "text": "the world believes peace is when the rest of the world is reloading. It's that moment of just everything's quiet except for loading our guns again for another firing shot.",
+          "author": "Billy Graham",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-4",
+          "excerpt": false
+        },
+        {
+          "text": "looking for love in all the wrong places",
+          "author": "the old song",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-6",
+          "excerpt": false
+        },
+        {
+          "text": "He is the Prince of Peace. As a king, he preserves the peace, commands peace. Nay, he creates peace in his kingdom. He is our peace, and it is his peace that both keeps the hearts of his people and rules in them. He is not only a peaceable prince, his reign is peaceable. But he is the author and giver of all good, all that peace which is present— is the present and future bliss of his subjects. That it shall be a peaceable government, agreeable to his character as the Prince of Peace. He shall rule by love, shall rule in men's hearts, so that wherever his government is, there shall be peace. And as his government increases, the peace shall increase. There shall be no end to the increase of his government, and it shall be still growing, no end of the increase of the peace of it, for the happiness of the subjects of this kingdom shall last to eternity and perhaps shall be progressive forever.",
+          "author": "Matthew Henry",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-34",
+          "excerpt": false
+        },
+        {
+          "text": "the world of love as Jonathan Edwards called it",
+          "author": "Jonathan Edwards",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-9",
+          "excerpt": false
+        }
+      ],
+      "short": "Covenant Life · Roseburg"
     }
   ]
 }
