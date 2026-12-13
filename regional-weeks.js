@@ -13,7 +13,8 @@ export const REGION_WEEKS = {
     "11-15-26",
     "11-22-26",
     "11-29-26",
-    "12-6-26"
+    "12-6-26",
+    "12-13-26"
   ],
   "/SGchurch/SovereignGrace": [
     "9-27-26",
