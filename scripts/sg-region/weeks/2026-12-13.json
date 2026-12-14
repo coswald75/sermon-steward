@@ -9,6 +9,80 @@
   },
   "sermons": [
     {
+      "church": "Emmaus Road Church",
+      "city": "Bozeman",
+      "state": "MT",
+      "preacher": "Ron Boomsma",
+      "title": "The Greatest Gift - A King Luke 1:26-33",
+      "ref": "Luke 1:26-33",
+      "url": "/SGchurch/EmmausRoadBozeman/sermons/the-greatest-gift-a-king-luke-1-26-33-2026-12-13.html",
+      "lines": [
+        {
+          "text": "In every way, Jesus was the perfect King. He fulfilled the role of the King in every way perfectly. He is the King God wanted us to have. He stands out as the perfect king, strong enough for the fiercest enemies that we have, yet tender enough for the frailest person in the room.",
+          "anchor": "unit-43"
+        },
+        {
+          "text": "But you see, the storyline of Israel's history makes one clear and powerful statement about what a good king is. A good king is the one who fights for his people and leads them into victory. That's what good kings do. They go first.",
+          "anchor": "unit-19"
+        },
+        {
+          "text": "We could sum up the role of the king: he fights for his people. He governs them justly. He cares for them dearly. And he is first and foremost faithful to God.",
+          "anchor": "unit-29"
+        },
+        {
+          "text": "Fourthly, the king represents God's rule, not replaces it. This is the greatest and the most overarching characteristic of a king in God's eyes. The actual rulership and reign belongs to the Lord, and the king operates as his agent.",
+          "anchor": "unit-27"
+        },
+        {
+          "text": "The fact is, Americans don't want a king. Israel wanted a king, wrongly. The truth is, God wants us to have a king. That is and was God's plan for his people, to appoint a king to rule over.",
+          "anchor": "unit-13"
+        },
+        {
+          "text": "Friends, strong leadership is not oppressive leadership, and strong leadership comes with a tenderness toward the weak. This is how God characterizes true rulership, true kingship.",
+          "anchor": "unit-37"
+        }
+      ],
+      "external": [
+        {
+          "text": "absolute authority corrupts Absolutely",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-7",
+          "excerpt": false
+        },
+        {
+          "text": "A government of the people, by the people, and for the people.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-7",
+          "excerpt": false
+        },
+        {
+          "text": "Saul has struck down his thousands and David his ten thousands",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "you remember the song that the women used to sing",
+          "anchor": "unit-18",
+          "excerpt": false
+        },
+        {
+          "text": "a doorkeeper in Your house is worth more",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-55",
+          "excerpt": false
+        }
+      ],
+      "short": "Emmaus Rd · Bozeman"
+    },
+    {
       "church": "Cornerstone Community Church",
       "city": "Burnsville",
       "state": "MN",
