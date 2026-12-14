@@ -9,78 +9,114 @@
   },
   "sermons": [
     {
-      "church": "Emmaus Road Church",
-      "city": "Bozeman",
-      "state": "MT",
-      "preacher": "Ron Boomsma",
-      "title": "The Greatest Gift - A King Luke 1:26-33",
-      "ref": "Luke 1:26-33",
-      "url": "/SGchurch/EmmausRoadBozeman/sermons/the-greatest-gift-a-king-luke-1-26-33-2026-12-13.html",
+      "church": "Providence Community Church",
+      "city": "Lenexa",
+      "state": "KS",
+      "preacher": "Chris Oswald",
+      "title": "The Nations and the Family",
+      "ref": "Isaiah 2:2-5",
+      "url": "/ProvidenceLenexa/sermons/the-nations-and-the-family-2026-12-13.html",
       "lines": [
         {
-          "text": "In every way, Jesus was the perfect King. He fulfilled the role of the King in every way perfectly. He is the King God wanted us to have. He stands out as the perfect king, strong enough for the fiercest enemies that we have, yet tender enough for the frailest person in the room.",
+          "text": "God's plan for filling the world full of his glory is to reform the family, is to turn the father back to the son and the son to the father, to make a woman capable of loving her husband in the way she was made to do, to make a man capable of loving his wife in the way that he was made to do.",
           "anchor": "unit-43"
         },
         {
-          "text": "But you see, the storyline of Israel's history makes one clear and powerful statement about what a good king is. A good king is the one who fights for his people and leads them into victory. That's what good kings do. They go first.",
+          "text": "Having done this for three decades now, families with the most peace have Christ in the highest place. It's that simple. If Christ is looming in your home, if you are in awe of Jesus, if you are in awe of the opportunity to access his holy hill and to learn his ways and walk with him, you're going to be okay.",
+          "anchor": "unit-46"
+        },
+        {
+          "text": "Jesus has fundamentally changed basic math in the home, the basic moral map of what a woman is, of what a child is, of what marriage is.",
+          "anchor": "unit-33"
+        },
+        {
+          "text": "Sexual reform under Christianity is hard to overstate. The expectation or the idolization of monogamy in any form. The conception of consent all flow from the gospel of Jesus Christ.",
+          "anchor": "unit-28"
+        },
+        {
+          "text": "The difference between the culture and Christianity in regards to children is night and day. And as we see folks return to paganism, we see those old attitudes toward children begin to erupt again and again and again.",
           "anchor": "unit-19"
         },
         {
-          "text": "We could sum up the role of the king: he fights for his people. He governs them justly. He cares for them dearly. And he is first and foremost faithful to God.",
-          "anchor": "unit-29"
-        },
-        {
-          "text": "Fourthly, the king represents God's rule, not replaces it. This is the greatest and the most overarching characteristic of a king in God's eyes. The actual rulership and reign belongs to the Lord, and the king operates as his agent.",
-          "anchor": "unit-27"
-        },
-        {
-          "text": "The fact is, Americans don't want a king. Israel wanted a king, wrongly. The truth is, God wants us to have a king. That is and was God's plan for his people, to appoint a king to rule over.",
-          "anchor": "unit-13"
-        },
-        {
-          "text": "Friends, strong leadership is not oppressive leadership, and strong leadership comes with a tenderness toward the weak. This is how God characterizes true rulership, true kingship.",
-          "anchor": "unit-37"
+          "text": "I want you to know that when we get to this passage in Isaiah 2, I'm not stretching when I say this really is the family, the home, it really is the hinge of national revival.",
+          "anchor": "unit-35"
         }
       ],
       "external": [
         {
-          "text": "absolute authority corrupts Absolutely",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-7",
+          "text": "I beg and entreat you to take care of the little one, and as soon as we receive our pay, I will send it up to you.",
+          "author": "a Roman tradesman who had gone to Alexandria to work",
+          "work": "1 B.C. letter fragment",
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-16",
           "excerpt": false
         },
         {
-          "text": "A government of the people, by the people, and for the people.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-7",
-          "excerpt": false
-        },
-        {
-          "text": "Saul has struck down his thousands and David his ten thousands",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "you remember the song that the women used to sing",
+          "text": "You shall not murder a child by abortion nor kill one that has been born.",
+          "author": "the Didache, amongst others of the oldest Christian documents",
+          "work": "Didache",
+          "attributed": true,
+          "as_said": null,
           "anchor": "unit-18",
           "excerpt": false
         },
         {
-          "text": "a doorkeeper in Your house is worth more",
-          "author": null,
+          "text": "everyone raises a son even if he is poor, but everyone exposes a daughter even if he is rich.",
+          "author": "A Greek comic",
           "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-55",
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-25",
+          "excerpt": false
+        },
+        {
+          "text": "don't you know what you're doing, people who are exposing your children?",
+          "author": "Justin Martyr",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-25",
+          "excerpt": false
+        },
+        {
+          "text": "they marry as do all, they beget children, but they do not destroy their offspring. They have a common table, but not a common bed.",
+          "author": "one ancient Christian in the first century",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-27",
+          "excerpt": false
+        },
+        {
+          "text": "if you caught your wife in adultery, you could kill her with impunity. She would not dare lay a finger on you if you committed adultery.",
+          "author": "Cato",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-29",
+          "excerpt": false
+        },
+        {
+          "text": "mistresses we keep for pleasure, concubines for the daily care of our bodies, but wives to bear as legitimate children, which we may or may not keep.",
+          "author": "one Athenian",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-29",
+          "excerpt": false
+        },
+        {
+          "text": "if we could get on without a wife, we would all avoid the annoyance.",
+          "author": "One Roman",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-30",
           "excerpt": false
         }
       ],
-      "short": "Emmaus Rd · Bozeman"
+      "short": "Providence · Lenexa"
     },
     {
       "church": "Cornerstone Community Church",
@@ -220,6 +256,80 @@
         }
       ],
       "short": "Grace Life · Hastings"
+    },
+    {
+      "church": "Emmaus Road Church",
+      "city": "Bozeman",
+      "state": "MT",
+      "preacher": "Ron Boomsma",
+      "title": "The Greatest Gift - A King Luke 1:26-33",
+      "ref": "Luke 1:26-33",
+      "url": "/SGchurch/EmmausRoadBozeman/sermons/the-greatest-gift-a-king-luke-1-26-33-2026-12-13.html",
+      "lines": [
+        {
+          "text": "In every way, Jesus was the perfect King. He fulfilled the role of the King in every way perfectly. He is the King God wanted us to have. He stands out as the perfect king, strong enough for the fiercest enemies that we have, yet tender enough for the frailest person in the room.",
+          "anchor": "unit-43"
+        },
+        {
+          "text": "But you see, the storyline of Israel's history makes one clear and powerful statement about what a good king is. A good king is the one who fights for his people and leads them into victory. That's what good kings do. They go first.",
+          "anchor": "unit-19"
+        },
+        {
+          "text": "We could sum up the role of the king: he fights for his people. He governs them justly. He cares for them dearly. And he is first and foremost faithful to God.",
+          "anchor": "unit-29"
+        },
+        {
+          "text": "Fourthly, the king represents God's rule, not replaces it. This is the greatest and the most overarching characteristic of a king in God's eyes. The actual rulership and reign belongs to the Lord, and the king operates as his agent.",
+          "anchor": "unit-27"
+        },
+        {
+          "text": "The fact is, Americans don't want a king. Israel wanted a king, wrongly. The truth is, God wants us to have a king. That is and was God's plan for his people, to appoint a king to rule over.",
+          "anchor": "unit-13"
+        },
+        {
+          "text": "Friends, strong leadership is not oppressive leadership, and strong leadership comes with a tenderness toward the weak. This is how God characterizes true rulership, true kingship.",
+          "anchor": "unit-37"
+        }
+      ],
+      "external": [
+        {
+          "text": "absolute authority corrupts Absolutely",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-7",
+          "excerpt": false
+        },
+        {
+          "text": "A government of the people, by the people, and for the people.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-7",
+          "excerpt": false
+        },
+        {
+          "text": "Saul has struck down his thousands and David his ten thousands",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "you remember the song that the women used to sing",
+          "anchor": "unit-18",
+          "excerpt": false
+        },
+        {
+          "text": "a doorkeeper in Your house is worth more",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-55",
+          "excerpt": false
+        }
+      ],
+      "short": "Emmaus Rd · Bozeman"
     }
   ]
 }
