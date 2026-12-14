@@ -3,57 +3,59 @@
   "region": "/SGchurch/MidwestNorthwest",
   "region_name": "Sovereign Grace Midwest/Northwest",
   "feature": {
-    "text": "God can And God will use anyone and anything to accomplish his purposes. Nothing can stand in his way.",
-    "preacher": "Rick Gamache",
-    "church": "Cornerstone Community Church"
+    "text": "That is exactly why Jesus was born, to do whatever it takes to bring his enemies into his family.",
+    "preacher": "Jeff",
+    "church": "Center Church of Star"
   },
   "sermons": [
     {
-      "church": "Center Church of Star",
-      "city": "Star",
-      "state": "ID",
-      "preacher": "Jeff",
-      "title": "Center Church Star | December 13, 2026",
-      "ref": "Matthew 2:1-12",
-      "url": "/SGchurch/CenterChurchStar/sermons/center-church-star-december-13-2026-2026-12-13.html",
+      "church": "Cross of Grace Church",
+      "city": "Chaska",
+      "state": "MN",
+      "preacher": "Andrew Schmidt",
+      "title": "Remember the Glory of Your King",
+      "ref": "Isaiah 9:1-7",
+      "url": "/SGchurch/CrossOfGraceChaska/sermons/remember-the-glory-of-your-king-2026-12-13.html",
       "lines": [
         {
-          "text": "Joy here is the realization that those who were who were in every way far off, and some would say the furthest off, they have been shown. The appearing has happened to them.",
-          "anchor": "unit-35"
+          "text": "Because God has given us a glorious and everlasting King, We can live with joy, confidence, and hope even in a world that remains dark.",
+          "anchor": "unit-16",
+          "filler_removed": true
         },
         {
-          "text": "Joy is the moment when it just sort of settles down on your heart and you realize it was all worth it. It didn't even close. It was all worth it.",
-          "anchor": "unit-36"
+          "text": "Jesus has defeated our enemy and put the powers of darkness to an open shame through triumph on the cross. At the cross, Christ conquered our greatest enemy: sin, Satan, death.",
+          "anchor": "unit-32"
         },
         {
-          "text": "That is exactly why Jesus was born, to do whatever it takes to bring his enemies into his family.",
-          "anchor": "unit-45"
+          "text": "Once we see the context of this, the message that I believe God wants you to hear this morning will be much more glorious, and you will clap for Jesus at the end of this message.",
+          "anchor": "unit-3",
+          "filler_removed": true
         },
         {
-          "text": "Adversity seems to amplify joy. We often think that joy is the absence of adversity, but it seems, especially in the scripture, that when adversity is present, joy is all the more powerful.",
-          "anchor": "unit-49"
+          "text": "Come to me, all who labor and are heavy laden, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and lowly in heart, and you will find rest for your soul, for my yoke is easy and my burden is light.",
+          "anchor": "unit-59"
         },
         {
-          "text": "Already we can see that something is changing. Already we can tell that in this story, the, the demarcations of what is normal and what is right is already seeming to take a different shape.",
-          "anchor": "unit-17"
+          "text": "Our eternal hope does not rest upon our zeal for God, but upon God's zeal to accomplish his redemptive purposes.",
+          "anchor": "unit-66"
         },
         {
-          "text": "When the Lord Christ returns and all things restored and everything is set as it should, we will not be satisfied with a better world. We, as followers of Christ, those of the new heavens and the new earth, will only be satisfied if we, like the wise men, get to behold the King forever and ever.",
-          "anchor": "unit-51"
+          "text": "This great victory is gonna be done by me alone. And God alone gets the glory for this victory.",
+          "anchor": "unit-29"
         }
       ],
       "external": [
         {
-          "text": "he who began a good work in you will be perfecting it until the day of Christ Jesus",
+          "text": "My grace is sufficient for you, for my power is made perfect in your weakness",
           "author": null,
           "work": null,
           "attributed": false,
-          "as_said": "my brother said earlier",
-          "anchor": "unit-52",
+          "as_said": "Jesus",
+          "anchor": "unit-53",
           "excerpt": false
         }
       ],
-      "short": "Center Church · Star"
+      "short": "Cross of Grace · Chaska"
     },
     {
       "church": "Providence Community Church",
@@ -164,6 +166,53 @@
         }
       ],
       "short": "Providence · Lenexa"
+    },
+    {
+      "church": "Center Church of Star",
+      "city": "Star",
+      "state": "ID",
+      "preacher": "Jeff",
+      "title": "Center Church Star | December 13, 2026",
+      "ref": "Matthew 2:1-12",
+      "url": "/SGchurch/CenterChurchStar/sermons/center-church-star-december-13-2026-2026-12-13.html",
+      "lines": [
+        {
+          "text": "Joy here is the realization that those who were who were in every way far off, and some would say the furthest off, they have been shown. The appearing has happened to them.",
+          "anchor": "unit-35"
+        },
+        {
+          "text": "Joy is the moment when it just sort of settles down on your heart and you realize it was all worth it. It didn't even close. It was all worth it.",
+          "anchor": "unit-36"
+        },
+        {
+          "text": "That is exactly why Jesus was born, to do whatever it takes to bring his enemies into his family.",
+          "anchor": "unit-45"
+        },
+        {
+          "text": "Adversity seems to amplify joy. We often think that joy is the absence of adversity, but it seems, especially in the scripture, that when adversity is present, joy is all the more powerful.",
+          "anchor": "unit-49"
+        },
+        {
+          "text": "Already we can see that something is changing. Already we can tell that in this story, the, the demarcations of what is normal and what is right is already seeming to take a different shape.",
+          "anchor": "unit-17"
+        },
+        {
+          "text": "When the Lord Christ returns and all things restored and everything is set as it should, we will not be satisfied with a better world. We, as followers of Christ, those of the new heavens and the new earth, will only be satisfied if we, like the wise men, get to behold the King forever and ever.",
+          "anchor": "unit-51"
+        }
+      ],
+      "external": [
+        {
+          "text": "he who began a good work in you will be perfecting it until the day of Christ Jesus",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "my brother said earlier",
+          "anchor": "unit-52",
+          "excerpt": false
+        }
+      ],
+      "short": "Center Church · Star"
     },
     {
       "church": "Cornerstone Community Church",
