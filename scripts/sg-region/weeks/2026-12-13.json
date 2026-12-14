@@ -9,6 +9,53 @@
   },
   "sermons": [
     {
+      "church": "Center Church of Star",
+      "city": "Star",
+      "state": "ID",
+      "preacher": "Jeff",
+      "title": "Center Church Star | December 13, 2026",
+      "ref": "Matthew 2:1-12",
+      "url": "/SGchurch/CenterChurchStar/sermons/center-church-star-december-13-2026-2026-12-13.html",
+      "lines": [
+        {
+          "text": "Joy here is the realization that those who were who were in every way far off, and some would say the furthest off, they have been shown. The appearing has happened to them.",
+          "anchor": "unit-35"
+        },
+        {
+          "text": "Joy is the moment when it just sort of settles down on your heart and you realize it was all worth it. It didn't even close. It was all worth it.",
+          "anchor": "unit-36"
+        },
+        {
+          "text": "That is exactly why Jesus was born, to do whatever it takes to bring his enemies into his family.",
+          "anchor": "unit-45"
+        },
+        {
+          "text": "Adversity seems to amplify joy. We often think that joy is the absence of adversity, but it seems, especially in the scripture, that when adversity is present, joy is all the more powerful.",
+          "anchor": "unit-49"
+        },
+        {
+          "text": "Already we can see that something is changing. Already we can tell that in this story, the, the demarcations of what is normal and what is right is already seeming to take a different shape.",
+          "anchor": "unit-17"
+        },
+        {
+          "text": "When the Lord Christ returns and all things restored and everything is set as it should, we will not be satisfied with a better world. We, as followers of Christ, those of the new heavens and the new earth, will only be satisfied if we, like the wise men, get to behold the King forever and ever.",
+          "anchor": "unit-51"
+        }
+      ],
+      "external": [
+        {
+          "text": "he who began a good work in you will be perfecting it until the day of Christ Jesus",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "my brother said earlier",
+          "anchor": "unit-52",
+          "excerpt": false
+        }
+      ],
+      "short": "Center Church · Star"
+    },
+    {
       "church": "Providence Community Church",
       "city": "Lenexa",
       "state": "KS",
