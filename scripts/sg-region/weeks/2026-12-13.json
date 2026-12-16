@@ -3,204 +3,11 @@
   "region": "/SGchurch/MidwestNorthwest",
   "region_name": "Sovereign Grace Midwest/Northwest",
   "feature": {
-    "text": "Our eternal hope does not rest upon our zeal for God, but upon God's zeal to accomplish his redemptive purposes.",
-    "preacher": "Andrew Schmidt",
-    "church": "Cross of Grace Church"
+    "text": "Christ's victory over death secures our future glory and sustains our present faithfulness.",
+    "preacher": "Matt Groen",
+    "church": "Emmaus Road Church"
   },
   "sermons": [
-    {
-      "church": "Covenant Life Fellowship",
-      "city": "Roseburg",
-      "state": "OR",
-      "preacher": "Luis Castellanos",
-      "title": "Joy",
-      "ref": "Psalm 98",
-      "url": "/SGchurch/CovenantLifeRoseburg/sermons/joy-2026-12-13.html",
-      "lines": [
-        {
-          "text": "Joy is a deep, Spirit-produced delight in God himself, rooted in the Gospel of Jesus Christ, grounded in the truth of God's promises, and sustained by confidence in God's goodness and sovereignty, regardless of our circumstances.",
-          "anchor": "unit-9"
-        },
-        {
-          "text": "The season of Advent is not simply about remembering that Jesus came into the world as a baby in Bethlehem. It is also about looking forward to the day when he will come again.",
-          "anchor": "unit-2"
-        },
-        {
-          "text": "Jesus came the first time to save sinners. He came in humility. He was born in Bethlehem, lived a perfect life, suffered under Pontius Pilate, died on a cross, and rose again on the third day. But he is coming again.",
-          "anchor": "unit-51"
-        },
-        {
-          "text": "As Christians, we need to remember God's character and God's saving work in our lives. We need to constantly rehearse his mercies and his promises. Why? Because forgetfulness is one of the enemies gratitude.",
-          "anchor": "unit-28"
-        },
-        {
-          "text": "We did not save ourselves. We did not contribute some measure of goodness that makes us worthy of God's acceptance. We did not climb our way up to God through religious activity, moral improvement, or good intentions. No, salvation is the work of God from beginning to end.",
-          "anchor": "unit-16"
-        },
-        {
-          "text": "A good, just judge must uphold what is right, and our God is perfectly righteous. He will not allow evil to continue forever. He will not abandon his people. He will not leave creation broken. He will come again to make all things right.",
-          "anchor": "unit-49"
-        }
-      ],
-      "external": [
-        {
-          "text": "Joy to the world,\" the Lord is come. Let earth receive her King.",
-          "author": "Isaac Watts",
-          "work": "\"Joy to the World\"",
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-1",
-          "excerpt": false
-        },
-        {
-          "text": "You contributed nothing to your salvation except for the sin that made it necessary.",
-          "author": "Jonathan Edwards",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-16",
-          "excerpt": false
-        },
-        {
-          "text": "God just doesn't throw a life preserver to a drowning person. He goes to the bottom of the sea and pulls a corpse from the bottom of the sea, takes him up on the bank, breathes into him the breath of life, and makes him alive.",
-          "author": "R.C. Sproul",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-17",
-          "excerpt": false
-        },
-        {
-          "text": "Wrongs will be righted, when Aslan comes in sight. At the sound of his roar, sorrows will be no more. When he bares his teeth, winter meets its death, and when he shakes his mane, we shall have spring again.",
-          "author": "C.S. Lewis",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-46",
-          "excerpt": false
-        },
-        {
-          "text": "Joy to the world, the Lord has come. Let earth receive her King.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-53",
-          "excerpt": false
-        }
-      ],
-      "short": "Covenant Life · Roseburg"
-    },
-    {
-      "church": "Emmaus Road Church",
-      "city": "Sioux Falls",
-      "state": "SD",
-      "preacher": "Matt Groen",
-      "title": "We Shall Be Changed",
-      "ref": "1 Corinthians 15:50-58",
-      "url": "/SGchurch/EmmausRoadSiouxFalls/sermons/we-shall-be-changed-1-corinthians-15-50-58-2026-12-13.html",
-      "lines": [
-        {
-          "text": "Christ's victory over death secures our future glory and sustains our present faithfulness.",
-          "anchor": "unit-10"
-        },
-        {
-          "text": "When we become glorified, we do not become less human but fully human. We will not be stripped of our humanity to just like float among the clouds. No, we- everything that sin has corrupted will be changed.",
-          "anchor": "unit-19"
-        },
-        {
-          "text": "It would do our souls well to think on the amazing doctrine of glorification. Glorification is the process of radical change, that that radical change that's required required for an eternal existence.",
-          "anchor": "unit-17"
-        },
-        {
-          "text": "We will not be like this forever. We will be changed from that perishable, mortal, frail, to the imperishable, the immortal, glorious. Our frailty, this frailty we all experience, is not forever. Isn't that such good news?",
-          "anchor": "unit-16"
-        },
-        {
-          "text": "He fulfilled the very law that was meant to condemn us. He bore in his own body the very sins that make us guilty, and he died the very death that we deserved. The power of death could not hold him, and the one who was dead is now alive.",
-          "anchor": "unit-25"
-        },
-        {
-          "text": "Not every kind of labor carries this promise. Not all labor is not in vain. Some labor is very much in vain, but labor that is done in the Lord, when it's done in connection to him, in relation to him, by faith in him, united to him, that type of labor is never in vain.",
-          "anchor": "unit-39"
-        }
-      ],
-      "external": [
-        {
-          "text": "Christmas is not an abstract observance of something or other. But a conscious commemoration of something in particular, a specific event that happened at a specific time in the course of human history, an event that defies logic and resists all naturalistic explanations. God so loved the world that he sent his Son to us, who was conceived by the Holy Spirit in the womb of a virgin, was born on a particular night, at a particular time, in a particular place. Such a thing could only happen in an enchanted world, a world where such things do not always happen, and yet a world where miracles do in fact occur, even if they are by definition the exception to the rule. We do live in that enchanted world, and the Christmas season is a season of consciously thinking on that wonder, that miracle of the Incarnation.",
-          "author": "Ryan Whitaker Smith",
-          "work": "Winter Fire: Christmas with G.K. Chesterton, day 10, \"On Christmas as an Antidote to a Disenchanted Imagination\"",
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-3",
-          "excerpt": false
-        },
-        {
-          "text": "make his blessings flow as far as the curse is found",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-20",
-          "excerpt": false
-        },
-        {
-          "text": "Death, as Charles Spurgeon put it, it's like this terrible dragon and monster that comes upon all men. Must be fought by all men. It cannot be avoided by any man.",
-          "author": "Charles Spurgeon",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-23",
-          "excerpt": false
-        },
-        {
-          "text": "Wrong will be made right. When Aslan comes in sight. At the sound of his roar, sorrows will be no more. When he bares his teeth, winter meets its death. And when he shakes his mane, we shall have spring again.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-30",
-          "excerpt": false
-        },
-        {
-          "text": "Joy to the world, the Lord has come.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-41",
-          "excerpt": false
-        },
-        {
-          "text": "that the Creator became a creature, that the Creator entered into his creation and assumed our humanity",
-          "author": "C.S. Lewis",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-2",
-          "excerpt": false
-        },
-        {
-          "text": "He he depicts heaven as this place of such substance and solidity that those who arrive there, they seem like ghosts in comparison. The blades of grass are, are too solid for their feet.",
-          "author": "C.S. Lewis",
-          "work": "The Great Divorce",
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-18",
-          "excerpt": false
-        },
-        {
-          "text": "Like the great Apollyon from The Pilgrim's Progress, death stands in the path of every human being and must be contended with.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-23",
-          "excerpt": false
-        }
-      ],
-      "short": "Emmaus Rd · Sioux Falls"
-    },
     {
       "church": "Providence Community Church",
       "city": "Lenexa",
@@ -312,6 +119,89 @@
       "short": "Providence · Lenexa"
     },
     {
+      "church": "Covenant Life Fellowship",
+      "city": "Roseburg",
+      "state": "OR",
+      "preacher": "Luis Castellanos",
+      "title": "Joy",
+      "ref": "Psalm 98",
+      "url": "/SGchurch/CovenantLifeRoseburg/sermons/joy-2026-12-13.html",
+      "lines": [
+        {
+          "text": "Joy is a deep, Spirit-produced delight in God himself, rooted in the Gospel of Jesus Christ, grounded in the truth of God's promises, and sustained by confidence in God's goodness and sovereignty, regardless of our circumstances.",
+          "anchor": "unit-9"
+        },
+        {
+          "text": "The season of Advent is not simply about remembering that Jesus came into the world as a baby in Bethlehem. It is also about looking forward to the day when he will come again.",
+          "anchor": "unit-2"
+        },
+        {
+          "text": "Jesus came the first time to save sinners. He came in humility. He was born in Bethlehem, lived a perfect life, suffered under Pontius Pilate, died on a cross, and rose again on the third day. But he is coming again.",
+          "anchor": "unit-51"
+        },
+        {
+          "text": "As Christians, we need to remember God's character and God's saving work in our lives. We need to constantly rehearse his mercies and his promises. Why? Because forgetfulness is one of the enemies gratitude.",
+          "anchor": "unit-28"
+        },
+        {
+          "text": "We did not save ourselves. We did not contribute some measure of goodness that makes us worthy of God's acceptance. We did not climb our way up to God through religious activity, moral improvement, or good intentions. No, salvation is the work of God from beginning to end.",
+          "anchor": "unit-16"
+        },
+        {
+          "text": "A good, just judge must uphold what is right, and our God is perfectly righteous. He will not allow evil to continue forever. He will not abandon his people. He will not leave creation broken. He will come again to make all things right.",
+          "anchor": "unit-49"
+        }
+      ],
+      "external": [
+        {
+          "text": "Joy to the world,\" the Lord is come. Let earth receive her King.",
+          "author": "Isaac Watts",
+          "work": "\"Joy to the World\"",
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-1",
+          "excerpt": false
+        },
+        {
+          "text": "You contributed nothing to your salvation except for the sin that made it necessary.",
+          "author": "Jonathan Edwards",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-16",
+          "excerpt": false
+        },
+        {
+          "text": "God just doesn't throw a life preserver to a drowning person. He goes to the bottom of the sea and pulls a corpse from the bottom of the sea, takes him up on the bank, breathes into him the breath of life, and makes him alive.",
+          "author": "R.C. Sproul",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-17",
+          "excerpt": false
+        },
+        {
+          "text": "Wrongs will be righted, when Aslan comes in sight. At the sound of his roar, sorrows will be no more. When he bares his teeth, winter meets its death, and when he shakes his mane, we shall have spring again.",
+          "author": "C.S. Lewis",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-46",
+          "excerpt": false
+        },
+        {
+          "text": "Joy to the world, the Lord has come. Let earth receive her King.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-53",
+          "excerpt": false
+        }
+      ],
+      "short": "Covenant Life · Roseburg"
+    },
+    {
       "church": "Center Church of Star",
       "city": "Star",
       "state": "ID",
@@ -357,6 +247,116 @@
         }
       ],
       "short": "Center Church · Star"
+    },
+    {
+      "church": "Emmaus Road Church",
+      "city": "Sioux Falls",
+      "state": "SD",
+      "preacher": "Matt Groen",
+      "title": "We Shall Be Changed",
+      "ref": "1 Corinthians 15:50-58",
+      "url": "/SGchurch/EmmausRoadSiouxFalls/sermons/we-shall-be-changed-1-corinthians-15-50-58-2026-12-13.html",
+      "lines": [
+        {
+          "text": "Christ's victory over death secures our future glory and sustains our present faithfulness.",
+          "anchor": "unit-10"
+        },
+        {
+          "text": "When we become glorified, we do not become less human but fully human. We will not be stripped of our humanity to just like float among the clouds. No, we- everything that sin has corrupted will be changed.",
+          "anchor": "unit-19"
+        },
+        {
+          "text": "It would do our souls well to think on the amazing doctrine of glorification. Glorification is the process of radical change, that that radical change that's required required for an eternal existence.",
+          "anchor": "unit-17"
+        },
+        {
+          "text": "We will not be like this forever. We will be changed from that perishable, mortal, frail, to the imperishable, the immortal, glorious. Our frailty, this frailty we all experience, is not forever. Isn't that such good news?",
+          "anchor": "unit-16"
+        },
+        {
+          "text": "He fulfilled the very law that was meant to condemn us. He bore in his own body the very sins that make us guilty, and he died the very death that we deserved. The power of death could not hold him, and the one who was dead is now alive.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "Not every kind of labor carries this promise. Not all labor is not in vain. Some labor is very much in vain, but labor that is done in the Lord, when it's done in connection to him, in relation to him, by faith in him, united to him, that type of labor is never in vain.",
+          "anchor": "unit-39"
+        }
+      ],
+      "external": [
+        {
+          "text": "Christmas is not an abstract observance of something or other. But a conscious commemoration of something in particular, a specific event that happened at a specific time in the course of human history, an event that defies logic and resists all naturalistic explanations. God so loved the world that he sent his Son to us, who was conceived by the Holy Spirit in the womb of a virgin, was born on a particular night, at a particular time, in a particular place. Such a thing could only happen in an enchanted world, a world where such things do not always happen, and yet a world where miracles do in fact occur, even if they are by definition the exception to the rule. We do live in that enchanted world, and the Christmas season is a season of consciously thinking on that wonder, that miracle of the Incarnation.",
+          "author": "Ryan Whitaker Smith",
+          "work": "Winter Fire: Christmas with G.K. Chesterton, day 10, \"On Christmas as an Antidote to a Disenchanted Imagination\"",
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-3",
+          "excerpt": false
+        },
+        {
+          "text": "make his blessings flow as far as the curse is found",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-20",
+          "excerpt": false
+        },
+        {
+          "text": "Death, as Charles Spurgeon put it, it's like this terrible dragon and monster that comes upon all men. Must be fought by all men. It cannot be avoided by any man.",
+          "author": "Charles Spurgeon",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-23",
+          "excerpt": false
+        },
+        {
+          "text": "Wrong will be made right. When Aslan comes in sight. At the sound of his roar, sorrows will be no more. When he bares his teeth, winter meets its death. And when he shakes his mane, we shall have spring again.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-30",
+          "excerpt": false
+        },
+        {
+          "text": "Joy to the world, the Lord has come.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-41",
+          "excerpt": false
+        },
+        {
+          "text": "that the Creator became a creature, that the Creator entered into his creation and assumed our humanity",
+          "author": "C.S. Lewis",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-2",
+          "excerpt": false
+        },
+        {
+          "text": "He he depicts heaven as this place of such substance and solidity that those who arrive there, they seem like ghosts in comparison. The blades of grass are, are too solid for their feet.",
+          "author": "C.S. Lewis",
+          "work": "The Great Divorce",
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-18",
+          "excerpt": false
+        },
+        {
+          "text": "Like the great Apollyon from The Pilgrim's Progress, death stands in the path of every human being and must be contended with.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-23",
+          "excerpt": false
+        }
+      ],
+      "short": "Emmaus Rd · Sioux Falls"
     },
     {
       "church": "Cross of Grace Church",
