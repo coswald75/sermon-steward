@@ -9,6 +9,71 @@
   },
   "sermons": [
     {
+      "church": "Cross of Grace Church",
+      "city": "Chaska",
+      "state": "MN",
+      "preacher": "Eby Peters",
+      "title": "Who is this King of Glory?",
+      "ref": "John 1:1-14",
+      "url": "/SGchurch/CrossOfGraceChaska/sermons/who-is-this-king-of-glory-2026-12-20.html",
+      "lines": [
+        {
+          "text": "Church, God is not only interested in a long-distance father-child relationship. He wants to have an intimate communion with you.",
+          "anchor": "unit-48"
+        },
+        {
+          "text": "In Genesis the Adam and Eve's disobedience caused mankind to be brought under the bondage of sin, death, and darkness. But John is saying here that God is sending Jesus, the second Adam, the eternal Word who has life in himself, that he is the light who can cause us to get out of darkness and translate unto us into his light.",
+          "anchor": "unit-29"
+        },
+        {
+          "text": "Church, the loyal covenantal love of God and his faithfulness is deeply anchored in who he is, and that's who our God is. He does not easily give up on his relationship.",
+          "anchor": "unit-51"
+        },
+        {
+          "text": "And Jesus was the incarnation. He was full of grace and truth. What does that mean? He is the manifestation and incarnation of God's steadfast love and faithfulness.",
+          "anchor": "unit-54"
+        },
+        {
+          "text": "And finally, not only he always existed, and not only was he with God, John wants to make it super clear: he is God. The Word was God, meaning Jesus is divine. He is a deity. He has all the characteristics of what it means to be God.",
+          "anchor": "unit-16"
+        },
+        {
+          "text": "So what is John trying to say here? He's saying the Jesus that I am writing to you about in my gospel, so you may believe in him, he is not just anybody. He is not just a prophet or a religious leader. He is is the Son of God.",
+          "anchor": "unit-18"
+        }
+      ],
+      "external": [
+        {
+          "text": "Holiday Celebrations May Increase Risk of Alcohol-Triggered Heart Rhythm problems",
+          "author": "Title of an article the preacher read that week",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-1",
+          "excerpt": false
+        },
+        {
+          "text": "and so does holiday stress",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-1",
+          "excerpt": false
+        },
+        {
+          "text": "Alcohol can trigger these episodes in several ways",
+          "author": "Dr. Kamila Tamariz",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-1",
+          "excerpt": false
+        }
+      ],
+      "short": "Cross of Grace · Chaska"
+    },
+    {
       "church": "Providence Community Church",
       "city": "Lenexa",
       "state": "KS",
