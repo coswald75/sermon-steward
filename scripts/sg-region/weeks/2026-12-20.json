@@ -3,121 +3,11 @@
   "region": "/SGchurch/MidwestNorthwest",
   "region_name": "Sovereign Grace Midwest/Northwest",
   "feature": {
-    "text": "God's Son was taken into a human family. So that sinners could be brought into God's family.",
-    "preacher": "Chad Haygood",
-    "church": "Grace Life Church"
+    "text": "God declares you righteous in Christ, and he also wants to make you righteous in Christ.",
+    "preacher": "Logan Thune",
+    "church": "Emmaus Road Church"
   },
   "sermons": [
-    {
-      "church": "Emmaus Road Church",
-      "city": "Sioux Falls",
-      "state": "SD",
-      "preacher": "Logan Thune",
-      "title": "Grace That Brings Us to Our Blessed Hope",
-      "ref": "Titus 2:11-14",
-      "url": "/SGchurch/EmmausRoadSiouxFalls/sermons/grace-that-brings-us-to-our-blessed-hope-titus-2-11-14-2026-12-20.html",
-      "lines": [
-        {
-          "text": "As Christians, we might wrongly think of grace as the antithesis to our effort, as though we're being the most grace-filled when we're being the most passive. But here Paul wants to correct this inaccurate way of thinking. He wants us to know that this disciplining grace. It's the galvanizing agent that spurs you on in your fight for obedience and for holiness.",
-          "anchor": "unit-28"
-        },
-        {
-          "text": "God's grace readies you for the return of Christ in glory. God's grace readies you for the return of Christ in glory, and we're gonna unpack that reality in 4 different parts this morning.",
-          "anchor": "unit-5"
-        },
-        {
-          "text": "We live in between the advents of Christ. Christ came first in humiliation, and he will come again in glory. And in these in-between years, the Lord is at work building his church that the gates of hell will not prevail against.",
-          "anchor": "unit-11"
-        },
-        {
-          "text": "Christ expiated sin, not encouraged it. He died to make your peace, but he died to make you holy.",
-          "anchor": "unit-22"
-        },
-        {
-          "text": "Christ has willingly given himself as the all-sufficient sacrifice and the substitute for your sin. And Paul says, so that you might be redeemed from all lawlessness. God declares you righteous in Christ, and he also wants to make you righteous in Christ.",
-          "anchor": "unit-25"
-        },
-        {
-          "text": "And I want to encourage you to think about history like Christians, so that our expectations and that our hopes and our longings are oriented and calibrated rightly. We do not want to be disillusioned in this life, on our way.",
-          "anchor": "unit-12"
-        }
-      ],
-      "external": [
-        {
-          "text": "Man has always lost his way. He has been a tramp ever since Eden, but he always knew, or thought he knew, what he was looking for. But in the bleak and blinding hail of skepticism to which he has now has been now so long subjected, he has begun for the first time to be chilled, not merely in his hopes, but in his desires. For the first time in history, he begins really to doubt the object of his wanderings on the earth. He has always lost his way, but now he's lost his address.",
-          "author": "G.K. Chesterton",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-13",
-          "excerpt": false
-        },
-        {
-          "text": "The history of the world is like wedding preparation, sometimes chaotic, sometimes disorganized, but with joy driving it all, the wedding day approaches. At first, we know nothing of it, but then the invitations go out. The Lord Jesus is born of a virgin and arrives among us. He proclaims the truth, and a handful start to get ready. He pays the dowry in his own blood, and more begin preparing themselves. The Spirit is poured out and we realize that the banquet is intended to include all men. The preparations will be far more extensive than we first thought, and so we get to it. Sometimes we get so caught up in the preparations that we forget the wedding and we lose our place. In such times, it is good to get out the invitation and to look at it again. That is what we do every Christmas. Unto us a son is given.",
-          "author": "Pastor Doug Wilson",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-15",
-          "excerpt": false
-        },
-        {
-          "text": "O come, O come, Emmanuel,\" and \"Ransom.\" captive Israel.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-17",
-          "excerpt": false
-        },
-        {
-          "text": "it was for us and for our salvation that He, the uncreated One, the One who was begotten and not made, it was for that reason that He came down from",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-18",
-          "excerpt": false
-        },
-        {
-          "text": "Paul envisions not a dogged acceptance of religious commandments, but a real zeal.",
-          "author": "\"one commentator\"",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-21",
-          "excerpt": false
-        },
-        {
-          "text": "an earnest commitment to something or someone, an earnest devotion toward a goal, or an unswerving resolve to fulfill an obligation.",
-          "author": "Our friend Jeff Percwell",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-23",
-          "excerpt": false
-        },
-        {
-          "text": "The grace of God has come to be a schoolmaster to us, to teach us, to train us, to prepare us for a more developed state. Christ has manifested in His own person that wonderful grace of God which is to deal with us as with sons, to educate us unto holiness and so to the full possession of our heavenly heritage. We are the many sons who are to be brought to glory by the discipline of grace. We generally think of law when we talk about schoolmasters and discipline, but grace itself has a discipline and a wonderful training power too.",
-          "author": "Charles Spurgeon",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-27",
-          "excerpt": false
-        },
-        {
-          "text": "the right defense against false sentiments is to inculcate just sentiments.",
-          "author": "Lewis",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-28",
-          "excerpt": false
-        }
-      ],
-      "short": "Emmaus Rd · Sioux Falls"
-    },
     {
       "church": "Providence Community Church",
       "city": "Lenexa",
@@ -128,19 +18,19 @@
       "url": "/ProvidenceLenexa/sermons/walking-in-the-light-2026-12-20.html",
       "lines": [
         {
-          "text": "People do not drift toward holiness. People do not drift toward holiness.",
+          "text": "People do not drift toward holiness. People do not drift toward holiness. Apart from grace-driven effort, people do not gravitate toward godliness, prayer and obedience to Scripture, faith and delight in the Lord.",
           "anchor": "unit-24"
         },
         {
-          "text": "When you encounter God's word, when you encounter his promises, you're either gonna become harder or more obedient. Those are the two things.",
+          "text": "When you encounter God's word, when you encounter his promises, you're either gonna become harder or more obedient. Those are the two things. You're either gonna become harder-hearted or more obedient. Those are the two options.",
           "anchor": "unit-16"
         },
         {
-          "text": "A promise, by its very existence, confronts you and pushes you in one of two directions. Every time you encounter a promise of God, you're propelled in one of two directions, two possible paths, if you will.",
+          "text": "A promise is not something that you can go out and find and hold on to. A promise, by its very existence, confronts you and pushes you in one of two directions. Every time you encounter a promise of God, you're propelled in one of two directions, two possible paths, if you will.",
           "anchor": "unit-8"
         },
         {
-          "text": "Christ is the only way that this polluted people could ever walk toward the promises God has issued in Isaiah 2:2-4.",
+          "text": "Christ is the only way that this polluted people could ever walk toward the promises God has issued in Isaiah 2:2-4. The only way that these people could walk toward the promises that God has given them is to walk toward them in Christ.",
           "anchor": "unit-42"
         },
         {
@@ -199,7 +89,7 @@
           "author": null,
           "work": null,
           "attributed": false,
-          "as_said": "another Handel's Messiah line",
+          "as_said": "Handel's Messiah",
           "anchor": "unit-41",
           "excerpt": false
         }
@@ -207,129 +97,7 @@
       "short": "Providence · Lenexa"
     },
     {
-      "church": "Covenant Life Fellowship",
-      "city": "Roseburg",
-      "state": "OR",
-      "preacher": "Dave York",
-      "title": "Advent Week 4: Love",
-      "ref": "Romans 5:6-8",
-      "url": "/SGchurch/CovenantLifeRoseburg/sermons/advent-week-4-love-2026-12-20.html",
-      "lines": [
-        {
-          "text": "It means it's more than God is loving. It means that love is intrinsic and fundamental to God's very nature. God cannot act without acting in love. He is the origin and the fountainhead, the source of love.",
-          "anchor": "unit-24"
-        },
-        {
-          "text": "In this moment in Genesis 3, a subtle yet very profound transition took place in humanity. We decided to sinfully love ourselves rather than loving the God who created us.",
-          "anchor": "unit-28"
-        },
-        {
-          "text": "God, all-sufficient God, was perfectly comfortable living in love before time ever began. God the Father, God the Son, God the Holy Spirit have eternally existed in perfect perfect unity, perfect fellowship, and according to this text in John 17, perfect love.",
-          "anchor": "unit-25"
-        },
-        {
-          "text": "What is Jesus saying here? He's saying the eternal love that we saw in verse 24 that love existed between God the Father and God the Son before the foundation of the world is the love that Jesus desires to be in His people.",
-          "anchor": "unit-49"
-        }
-      ],
-      "external": [
-        {
-          "text": "The real meaning of the Christmas story is challenging. It is about love coming down.",
-          "author": "Sinclair Ferguson",
-          "work": "Love Came Down",
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-15",
-          "excerpt": false
-        },
-        {
-          "text": "the pinnacle, if you will, of the text of Scripture",
-          "author": "D.A. Carson",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-22",
-          "excerpt": false
-        },
-        {
-          "text": "Our act was to sin. God's act was to love and send.",
-          "author": "My New Testament professor Daniel Akins",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-42",
-          "excerpt": false
-        },
-        {
-          "text": "Jesus loves me, this I know.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-44",
-          "excerpt": false
-        }
-      ],
-      "short": "Covenant Life · Roseburg"
-    },
-    {
-      "church": "Center Church of Star",
-      "city": "Star",
-      "state": "ID",
-      "preacher": "Jeff",
-      "title": "Center Church Star | December 20, 2026",
-      "ref": "Matthew 2:13-18",
-      "url": "/SGchurch/CenterChurchStar/sermons/center-church-star-december-20-2026-2026-12-20.html",
-      "lines": [
-        {
-          "text": "Advent is about crucifixion. And being about crucifixion, it is about resurrection. Because at the end of the day, Jesus right now sits on the throne, alive and well and ruling, and none oppose him successfully.",
-          "anchor": "unit-54"
-        },
-        {
-          "text": "The love of God in Christmas is never absent, convenient or not. Of the cross of Christ.",
-          "anchor": "unit-48"
-        },
-        {
-          "text": "The plans of God aren't going to be changed because of the boogeyman.",
-          "anchor": "unit-13"
-        },
-        {
-          "text": "Grief is love measured not by what we have, but what we had. It's what we remember having at one time.",
-          "anchor": "unit-39"
-        },
-        {
-          "text": "The Bible does not overlook despair. It does not pretend to dull the reader's pain. And it it does all this and reveals one massive truth: it can be trusted.",
-          "anchor": "unit-36"
-        },
-        {
-          "text": "Who do you know, what adversary do you know that has the ability to take the efforts that you apply and take them and shape them to do their purposes? I can't do that. The Lord here does not flex by taking off Herod's head. He flexes by saying he can spin his wheels all he wants, but everything he does will serve my purpose at the end.",
-          "anchor": "unit-20"
-        }
-      ],
-      "external": [
-        {
-          "text": "Who can be insensible to the outpourings of good feeling and the honest interchange of affectionate attachment which abound at this season of year?\" A Christmas family party. We know nothing in nature more delightful. There seems even a magic in the very name of Christmas.",
-          "author": "Charles Dickens (introduced as \"this author\")",
-          "work": null,
-          "attributed": true,
-          "as_said": null,
-          "anchor": "unit-1",
-          "excerpt": false
-        },
-        {
-          "text": "the 1983 film A Christmas Story",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "someone he quoted",
-          "anchor": "unit-2",
-          "excerpt": false
-        }
-      ],
-      "short": "Center Church · Star"
-    },
-    {
-      "church": "Cross of Grace Church",
+      "church": "Cross of Grace Church Chaska",
       "city": "Chaska",
       "state": "MN",
       "preacher": "Eby Peters",
@@ -346,20 +114,20 @@
           "anchor": "unit-29"
         },
         {
-          "text": "Church, the loyal covenantal love of God and his faithfulness is deeply anchored in who he is, and that's who our God is. He does not easily give up on his relationship.",
+          "text": "Church, the loyal covenantal love of God and his faithfulness is deeply anchored in who he is, and that's who our God is.",
           "anchor": "unit-51"
+        },
+        {
+          "text": "And finally, not only he always existed, and not only was he with God, John wants to make it super clear: he is God.",
+          "anchor": "unit-16"
         },
         {
           "text": "And Jesus was the incarnation. He was full of grace and truth. What does that mean? He is the manifestation and incarnation of God's steadfast love and faithfulness.",
           "anchor": "unit-54"
         },
         {
-          "text": "And finally, not only he always existed, and not only was he with God, John wants to make it super clear: he is God. The Word was God, meaning Jesus is divine. He is a deity. He has all the characteristics of what it means to be God.",
-          "anchor": "unit-16"
-        },
-        {
-          "text": "So what is John trying to say here? He's saying the Jesus that I am writing to you about in my gospel, so you may believe in him, he is not just anybody. He is not just a prophet or a religious leader. He is is the Son of God.",
-          "anchor": "unit-18"
+          "text": "The cross makes a way for us not just to begin a relationship with God as his child, but the cross makes a way for us to continue in sweet communion and fellowship with our God.",
+          "anchor": "unit-55"
         }
       ],
       "external": [
@@ -411,16 +179,20 @@
           "anchor": "unit-26"
         },
         {
-          "text": "The only weapon Satan has that can destroy us in death is unforgiven sin. Only unforgiven sin incurs the wrath of God and separates a person from him forever.",
-          "anchor": "unit-27"
-        },
-        {
           "text": "God became a vulnerable human being not only so that he could experience human death, but also so that he could experience a human life, a life filled with suffering and temptation, a life just like yours just like mine.",
           "anchor": "unit-37"
         },
         {
           "text": "May the Spirit make it even bigger in our eyes today. May it take our breath away again right now. May Jesus get bigger as we remember again that God became a man in order to die for us.",
           "anchor": "unit-13"
+        },
+        {
+          "text": "Jesus, in all his Christmas glory, should appear to us bigger and brighter as we press into him and nuzzle our face in his mane and feel the holy breath of his word on our neck",
+          "anchor": "unit-4"
+        },
+        {
+          "text": "Jesus came and died to destroy the one who has the power of death and so deliver those who lived in slavery to fear of death. Us. He freed us from fear.",
+          "anchor": "unit-20"
         }
       ],
       "external": [
@@ -486,15 +258,6 @@
           "as_said": "someone he quoted",
           "anchor": "unit-44",
           "excerpt": false
-        },
-        {
-          "text": "fear not, I am the first and the last and the living one. I died, and behold, I am alive forevermore, and I have the keys of death and Hades.",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "Book of Revelation chapter 1, verse 17 and 18",
-          "anchor": "unit-36",
-          "excerpt": false
         }
       ],
       "short": "Cornerstone · Burnsville"
@@ -509,7 +272,7 @@
       "url": "/SGchurch/GraceLifeHastings/sermons/taken-in-2026-12-20.html",
       "lines": [
         {
-          "text": "The eternal Son of God, the one who made the stars and upholds the universe, he took to himself a real human body and a real human soul in the womb of the Virgin Mary.",
+          "text": "The eternal Son of God, the one who made the stars and upholds the universe, he took to himself a real human body and a real human soul in the womb of the Virgin Mary. He did this without ceasing to be truly God.",
           "anchor": "unit-32"
         },
         {
@@ -517,20 +280,20 @@
           "anchor": "unit-34"
         },
         {
-          "text": "God is not put off or distracted by how dark or how low things get.",
+          "text": "Church, the greatest news in all the world is that the light of the Savior's coming has shone into our darkness. This gives us much joy and reason to celebrate his coming.",
+          "anchor": "unit-1"
+        },
+        {
+          "text": "And right there is when God steps in. In this moment, God enters because God is not put off by how low things have gotten. David's house is just a stump. No palace, no crown. This is as low as it gets.",
           "anchor": "unit-27"
         },
         {
-          "text": "God's Son was taken into a human family. So that sinners could be brought into God's family.",
-          "anchor": "unit-47"
+          "text": "Whatever looks cut down, whatever looks broken, whether in society or in your own life right now, whatever looks broken, it's not too low for God to step into it.",
+          "anchor": "unit-28"
         },
         {
-          "text": "In Christ, the actual presence of God with his people, and not as before his shadowy presence, has been exhibited.",
-          "anchor": "unit-35"
-        },
-        {
-          "text": "God's Son was taken in by a carpenter so that sinners could be taken in by God.",
-          "anchor": "unit-21"
+          "text": "God's Son was taken in by a carpenter so that sinners could be taken in by God. God takes sinners in puts his name on them, and then sets a feast for them.",
+          "anchor": "unit-50"
         }
       ],
       "external": [
@@ -611,6 +374,116 @@
     },
     {
       "church": "Emmaus Road Church",
+      "city": "Sioux Falls",
+      "state": "SD",
+      "preacher": "Logan Thune",
+      "title": "Grace That Brings Us to Our Blessed Hope",
+      "ref": "Titus 2:11-14",
+      "url": "/SGchurch/EmmausRoadSiouxFalls/sermons/grace-that-brings-us-to-our-blessed-hope-titus-2-11-14-2026-12-20.html",
+      "lines": [
+        {
+          "text": "We live in between the advents of Christ. Christ came first in humiliation, and he will come again in glory.",
+          "anchor": "unit-11"
+        },
+        {
+          "text": "Christ expiated sin, not encouraged it. He died to make your peace, but he died to make you holy.",
+          "anchor": "unit-22"
+        },
+        {
+          "text": "God declares you righteous in Christ, and he also wants to make you righteous in Christ.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "God's grace readies you for the return of Christ in glory.",
+          "anchor": "unit-5"
+        },
+        {
+          "text": "This is not simply the glory of God the Father, nor simply the glory of Jesus independent from the Father and the Spirit, but this is the imagination-expanding, the wonder-producing glory of the risen Christ and the triune God that surpasses our human comprehension.",
+          "anchor": "unit-36"
+        },
+        {
+          "text": "As Christians, we know that this first coming of Christ changed the trajectory of human history. The light came down and a new day dawns.",
+          "anchor": "unit-9"
+        }
+      ],
+      "external": [
+        {
+          "text": "Man has always lost his way. He has been a tramp ever since Eden, but he always knew, or thought he knew, what he was looking for. But in the bleak and blinding hail of skepticism to which he has now has been now so long subjected, he has begun for the first time to be chilled, not merely in his hopes, but in his desires. For the first time in history, he begins really to doubt the object of his wanderings on the earth. He has always lost his way, but now he's lost his address.",
+          "author": "G.K. Chesterton",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-13",
+          "excerpt": false
+        },
+        {
+          "text": "The history of the world is like wedding preparation, sometimes chaotic, sometimes disorganized, but with joy driving it all, the wedding day approaches. At first, we know nothing of it, but then the invitations go out. The Lord Jesus is born of a virgin and arrives among us. He proclaims the truth, and a handful start to get ready. He pays the dowry in his own blood, and more begin preparing themselves. The Spirit is poured out and we realize that the banquet is intended to include all men. The preparations will be far more extensive than we first thought, and so we get to it. Sometimes we get so caught up in the preparations that we forget the wedding and we lose our place. In such times, it is good to get out the invitation and to look at it again. That is what we do every Christmas. Unto us a son is given.",
+          "author": "Pastor Doug Wilson",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-15",
+          "excerpt": false
+        },
+        {
+          "text": "O come, O come, Emmanuel,\" and \"Ransom.\" captive Israel.",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-17",
+          "excerpt": false
+        },
+        {
+          "text": "it was for us and for our salvation that He, the uncreated One, the One who was begotten and not made, it was for that reason that He came down from",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-18",
+          "excerpt": false
+        },
+        {
+          "text": "Paul envisions not a dogged acceptance of religious commandments, but a real zeal.",
+          "author": "\"one commentator\"",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-21",
+          "excerpt": false
+        },
+        {
+          "text": "an earnest commitment to something or someone, an earnest devotion toward a goal, or an unswerving resolve to fulfill an obligation.",
+          "author": "Our friend Jeff Percwell",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-23",
+          "excerpt": false
+        },
+        {
+          "text": "The grace of God has come to be a schoolmaster to us, to teach us, to train us, to prepare us for a more developed state. Christ has manifested in His own person that wonderful grace of God which is to deal with us as with sons, to educate us unto holiness and so to the full possession of our heavenly heritage. We are the many sons who are to be brought to glory by the discipline of grace. We generally think of law when we talk about schoolmasters and discipline, but grace itself has a discipline and a wonderful training power too.",
+          "author": "Charles Spurgeon",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-27",
+          "excerpt": false
+        },
+        {
+          "text": "the right defense against false sentiments is to inculcate just sentiments.",
+          "author": "Lewis",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-28",
+          "excerpt": false
+        }
+      ],
+      "short": "Emmaus Rd · Sioux Falls"
+    },
+    {
+      "church": "Emmaus Road Church",
       "city": "Bozeman",
       "state": "MT",
       "preacher": "Ron Boomsma",
@@ -619,9 +492,8 @@
       "url": "/SGchurch/EmmausRoadBozeman/sermons/jesus-is-wonderful-2026-12-20.html",
       "lines": [
         {
-          "text": "For you and I to know the true wonder of Jesus is the starting point for you and I dealing with all the problems that we face in this life.",
-          "anchor": "unit-12",
-          "filler_removed": true
+          "text": "What was accomplished for us in and through Christ could only have taken place and could have only been accomplished because he was entirely God and entirely man.",
+          "anchor": "unit-26"
         },
         {
           "text": "This is a word in the Hebrew that has been almost exclusively used to describe things that only God can do. We are talking about a description for things that are beyond human capabilities.",
@@ -630,6 +502,10 @@
         {
           "text": "Grace is wonderful. Wages are right. Wages are good. Grace is wonderful. Grace is supernatural.",
           "anchor": "unit-46"
+        },
+        {
+          "text": "This is the King who came and defeated death itself, went for our greatest enemy and defeated that enemy, and with defeating that enemy sets us free from the bondage we were stuck in, trapped in, could not free ourselves from.",
+          "anchor": "unit-42"
         }
       ],
       "external": [
@@ -670,6 +546,15 @@
           "excerpt": false
         },
         {
+          "text": "No one ever spoke like this man",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "someone he quoted",
+          "anchor": "unit-32",
+          "excerpt": false
+        },
+        {
           "text": "the Word of God is living and active, sharper than any two-edged sword, piercing to the division of soul and spirit, of joints and of marrow, and discerning the thoughts and the intentions of the heart",
           "author": null,
           "work": null,
@@ -695,18 +580,139 @@
           "as_said": "someone he quoted",
           "anchor": "unit-38",
           "excerpt": false
+        }
+      ],
+      "short": "Emmaus Rd · Bozeman"
+    },
+    {
+      "church": "Center Church of Star",
+      "city": "Star",
+      "state": "ID",
+      "preacher": "Jeff",
+      "title": "Center Church Star | December 20, 2026",
+      "ref": "Matthew 2:13-18",
+      "url": "/SGchurch/CenterChurchStar/sermons/center-church-star-december-20-2026-2026-12-20.html",
+      "lines": [
+        {
+          "text": "It is critical that we are able to know and to see the love of God even in the midst of tragedy, especially when that tragedy takes place in a time like Christmas.",
+          "anchor": "unit-9"
         },
         {
-          "text": "But God shows his love for us in that while we were still sinners, Christ died for us",
+          "text": "The plans of God aren't going to be changed because of the boogeyman.",
+          "anchor": "unit-13"
+        },
+        {
+          "text": "The Bible does not overlook despair. It does not pretend to dull the reader's pain. And it it does all this and reveals one massive truth: it can be trusted.",
+          "anchor": "unit-36"
+        },
+        {
+          "text": "The love of God in Christmas is never absent, convenient or not. Of the cross of Christ.",
+          "anchor": "unit-48"
+        },
+        {
+          "text": "Who do you know, what adversary do you know that has the ability to take the efforts that you apply and take them and shape them to do their purposes? I can't do that. The Lord here does not flex by taking off Herod's head. He flexes by saying he can spin his wheels all he wants, but everything he does will serve my purpose at the end.",
+          "anchor": "unit-20"
+        },
+        {
+          "text": "Advent is about crucifixion. And being about crucifixion, it is about resurrection. Because at the end of the day, Jesus right now sits on the throne, alive and well and ruling, and none oppose him successfully.",
+          "anchor": "unit-54"
+        }
+      ],
+      "external": [
+        {
+          "text": "Who can be insensible to the outpourings of good feeling and the honest interchange of affectionate attachment which abound at this season of year?\" A Christmas family party. We know nothing in nature more delightful. There seems even a magic in the very name of Christmas.",
+          "author": "Charles Dickens (introduced as \"this author\")",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-1",
+          "excerpt": false
+        },
+        {
+          "text": "1983 film A Christmas Story",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "film",
+          "anchor": "unit-2",
+          "excerpt": false
+        }
+      ],
+      "short": "Center Church · Star"
+    },
+    {
+      "church": "Covenant Life Fellowship",
+      "city": "Roseburg",
+      "state": "OR",
+      "preacher": "Dave York",
+      "title": "Advent Week 4: Love",
+      "ref": "Romans 5:6-8",
+      "url": "/SGchurch/CovenantLifeRoseburg/sermons/advent-week-4-love-2026-12-20.html",
+      "lines": [
+        {
+          "text": "It means it's more than God is loving. It means that love is intrinsic and fundamental to God's very nature. God cannot act without acting in love. He is the origin and the fountainhead, the source of love.",
+          "anchor": "unit-24"
+        },
+        {
+          "text": "In this moment in Genesis 3, a subtle yet very profound transition took place in humanity. We decided to sinfully love ourselves rather than loving the God who created us.",
+          "anchor": "unit-28"
+        },
+        {
+          "text": "And God sent his Son to be the propitiation for our sins, which is just a big word that means Jesus bore the wrath of God that our sins deserved, so that we could be forgiven of our sins, made right with God, have a good right relationship with God, experience the love of God, and be made spiritually alive.",
+          "anchor": "unit-42"
+        },
+        {
+          "text": "Friends, the the manger in Bethlehem reveals God's willingness to come to us and make his love manifest. And the cross reveals how far he was willing to go to reveal how manifest that love is.",
+          "anchor": "unit-46"
+        },
+        {
+          "text": "God, all-sufficient God, was perfectly comfortable living in love before time ever began. God the Father, God the Son, God the Holy Spirit have eternally existed in perfect perfect unity, perfect fellowship, and according to this text in John 17, perfect love.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "What is Jesus saying here? He's saying the eternal love that we saw in verse 24 that love existed between God the Father and God the Son before the foundation of the world is the love that Jesus desires to be in His people.",
+          "anchor": "unit-49"
+        }
+      ],
+      "external": [
+        {
+          "text": "The real meaning of the Christmas story is challenging. It is about love coming down.",
+          "author": "Sinclair Ferguson",
+          "work": "Love Came Down",
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-15",
+          "excerpt": false
+        },
+        {
+          "text": "the pinnacle, if you will, of the text of Scripture",
+          "author": "D.A. Carson",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-22",
+          "excerpt": false
+        },
+        {
+          "text": "Our act was to sin. God's act was to love and send.",
+          "author": "My New Testament professor Daniel Akins",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-42",
+          "excerpt": false
+        },
+        {
+          "text": "Jesus loves me, this I know.",
           "author": null,
           "work": null,
           "attributed": false,
           "as_said": "someone he quoted",
-          "anchor": "unit-38",
+          "anchor": "unit-44",
           "excerpt": false
         }
       ],
-      "short": "Emmaus Rd · Bozeman"
+      "short": "Covenant Life · Roseburg"
     }
   ]
 }
