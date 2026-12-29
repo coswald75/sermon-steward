@@ -3,11 +3,120 @@
   "region": "/SGchurch/MidwestNorthwest",
   "region_name": "Sovereign Grace Midwest/Northwest",
   "feature": {
-    "text": "Despite the changing circumstances of life, the joy of the Lord is our unchanging strength.",
-    "preacher": "Garret Watkins",
-    "church": "Grace Life Church"
+    "text": "Your heart's affection will follow your heart's attention.",
+    "preacher": "Dan Birkholz",
+    "church": "Cross of Grace Church"
   },
   "sermons": [
+    {
+      "church": "Covenant Life Fellowship",
+      "city": "Roseburg",
+      "state": "OR",
+      "preacher": "Dave York",
+      "title": "Always Abounding",
+      "ref": "1 Corinthians 15:58",
+      "url": "/SGchurch/CovenantLifeRoseburg/sermons/always-abounding-2026-12-27.html",
+      "lines": [
+        {
+          "text": "Doing what is right in the eyes of God and leaving the results in the hands of God over the long haul is success.",
+          "anchor": "unit-0"
+        },
+        {
+          "text": "It connects Christ's victory over all things to how his people are to respond to that glorious victory in Christ.",
+          "anchor": "unit-17"
+        },
+        {
+          "text": "Because our circumstances will give us a million reasons to quit. But Christ's victory. Christ's coming. Him being victorious over all. Him being the Chief Shepherd of the sheep. Him being the King of Kings and the Lord of Lords. The one who will come with with tattoos on his thighs that say, \"He is the King.\" He gives us every reason to remain faithful.",
+          "anchor": "unit-20"
+        },
+        {
+          "text": "It means labor a heart, a life, that comes from and flows out of our relationship with Jesus. It's work that's empowered by His grace and dependent on His Spirit.",
+          "anchor": "unit-43"
+        },
+        {
+          "text": "How much of that stuff goes unnoticed, unacknowledged, unappreciated by other people? Most of it. But listen, your Heavenly Father sees all of it. He sees all of it, and he will reward you in his time.",
+          "anchor": "unit-52"
+        },
+        {
+          "text": "I wonder how much of our discouragement comes from assuming responsibility for something that only God has reserved for himself.",
+          "anchor": "unit-57"
+        }
+      ],
+      "external": [
+        {
+          "text": "the best thing a Christian can do at his job is to be a great employee, working hard unto the Lord for the benefit of your employer.",
+          "author": "Tim Keller",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-47",
+          "excerpt": false
+        }
+      ],
+      "short": "Covenant Life · Roseburg"
+    },
+    {
+      "church": "Center Church of Star",
+      "city": "Star",
+      "state": "ID",
+      "preacher": "Jeff",
+      "title": "Center Church Star | December 27, 2026",
+      "ref": "Matthew 2:19-23",
+      "url": "/SGchurch/CenterChurchStar/sermons/center-church-star-december-27-2026-2026-12-27.html",
+      "lines": [
+        {
+          "text": "And what this leads us to is that when Matthew is constantly pointing back, saying this was happened to fulfill, or this happened because, or this happened as so it was said, these things are to show us- because almost all of them are like hundreds of years beforehand- it is to demonstrate that God in his kindness had been busy at work preparing, planning, and speaking of those plans to us, that he was going to give us the Christ.",
+          "anchor": "unit-9"
+        },
+        {
+          "text": "This is, this is an amazing gift. God's protection for his purposes is meant to give us a growing confidence, not in ourselves, not in being familiar with life or like wisdom or something like that. It is to give us a growing confidence in the Lord we follow, in knowing his ways and knowing that he loves us and is kind to us and is going to protect us.",
+          "anchor": "unit-24"
+        },
+        {
+          "text": "In Christ, hope, peace, joy, and love are delivered to the world, not just to the righteous of Judea and Jerusalem. Every nation, every tribe, every tongue, the gift of Christ for them to rescue the world. He is given- he is given to proclaim, protect, and provide for all, not just the fitting but the misfits too.",
+          "anchor": "unit-36"
+        },
+        {
+          "text": "All these things are a demonstration that the Lord God God not only proclaims, but he protects his purposes. He guarantees them. There is no backup plan. There is no set of contingencies, of levers that will be flipped if this or that happens.",
+          "anchor": "unit-19"
+        },
+        {
+          "text": "You see, the more often you are familiar with the difficulties that will come in this life and God's protection and his guarding and his deliverance in those difficult times, in his helping us and guiding us and being in control, we stop driving white-knuckled and we start to just be familiar with, yep, this is dangerous.",
+          "anchor": "unit-22"
+        },
+        {
+          "text": "That is far greater than just lyrics we sing in a song every year, far more than a song most of us have been singing our whole life. Life. This is the place. This is what is, I think, very clearly indicated by what it means to be calling Jesus the Nazarene. This is the place where you were written off.",
+          "anchor": "unit-35"
+        }
+      ],
+      "external": [],
+      "short": "Center Church · Star"
+    },
+    {
+      "church": "Emmaus Road Church",
+      "city": "Bozeman",
+      "state": "MT",
+      "preacher": "Ron Boomsma",
+      "title": "Be Filled With The Spirit",
+      "ref": "Ephesians 5:18",
+      "url": "/SGchurch/EmmausRoadBozeman/sermons/be-filled-with-the-spirit-ephesians-5-18-2026-12-27.html",
+      "lines": [
+        {
+          "text": "What we need to come to terms with is the reality that we were made to live a life in God's presence. And that the Spirit in us, constantly active, is the way the Christian life is meant to be lived.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "Being filled with the Spirit, in other words, This is a description of the normal Christian life all the time. It's not some unusual experience, not some one-time one-off or occasional.",
+          "anchor": "unit-16"
+        },
+        {
+          "text": "That moment is normal Christianity because the call is in that moment for you and I to realize I need to be filled with the Holy Spirit right now for this, in this situation.",
+          "anchor": "unit-20"
+        }
+      ],
+      "external": [],
+      "short": "Emmaus Rd · Bozeman"
+    },
     {
       "church": "Providence Community Church",
       "city": "Lenexa",
@@ -43,18 +152,73 @@
           "anchor": "unit-20"
         }
       ],
+      "external": [],
+      "short": "Providence · Lenexa"
+    },
+    {
+      "church": "Cross of Grace Church",
+      "city": "Chaska",
+      "state": "MN",
+      "preacher": "Dan Birkholz",
+      "title": "Behold The Son",
+      "ref": "Hebrews 1:1-4",
+      "url": "/SGchurch/CrossOfGraceChaska/sermons/behold-the-son-hebrews-1-1-4-2026-12-27.html",
+      "lines": [
+        {
+          "text": "To behold Jesus is to inevitably become changed by Jesus.",
+          "anchor": "unit-11"
+        },
+        {
+          "text": "Perfect security, ongoing change. This is what he does from on high. Ha! He has eyes for you. He has eyes for you.",
+          "anchor": "unit-18"
+        },
+        {
+          "text": "His rule then is our freedom. His presence becomes our very liberty. No addiction is too strong for him to break. No sin is too great that he cannot forgive.",
+          "anchor": "unit-19"
+        },
+        {
+          "text": "For him to require change in you will always mean that he's aligning you with nothing less than himself.",
+          "anchor": "unit-25"
+        },
+        {
+          "text": "Your heart's affection will follow your heart's attention.",
+          "anchor": "unit-40"
+        },
+        {
+          "text": "Biblical perseverance means you're getting God into your pain. You're getting God into the hard things. God is with you in and through.",
+          "anchor": "unit-7"
+        }
+      ],
       "external": [
         {
-          "text": "when we confess our sins, He's faithful and just to forgive us and to cleanse us from all unrighteousness.",
+          "text": "if you reduce that 92 million miles between us and to the to the sun, if you reduce it to the thickness of a piece of paper, he says, to get to just the next star would require a 70-foot stack of paper. He said if you were to cross the Milky Way, the diameter of the Milky Way, he said it would be a 310-mile stack of paper.",
+          "author": "Tim Keller",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-24",
+          "excerpt": false
+        },
+        {
+          "text": "he's not simply someone who you invite into your life to be your assistant.",
           "author": null,
           "work": null,
           "attributed": false,
-          "as_said": "this gospel word",
-          "anchor": "unit-61",
+          "as_said": "someone he quoted",
+          "anchor": "unit-25",
+          "excerpt": false
+        },
+        {
+          "text": "Jesus was so divine that you're left to question his humanity, but then so human that you would question his divinity.",
+          "author": "J.I. Packer",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-35",
           "excerpt": false
         }
       ],
-      "short": "Providence · Lenexa"
+      "short": "Cross of Grace · Chaska"
     },
     {
       "church": "Cornerstone Community Church",
@@ -80,10 +244,6 @@
         {
           "text": "In other words, we do not run the marathon alone. We're in a marathon race together in order to help one another along the way, to help one another get across that finish line.",
           "anchor": "unit-16"
-        },
-        {
-          "text": "Sin wants us to remain alone. Sin wants to remain unknown. It shuns the light. In the darkness of the unexpressed, it poisons the whole being of a person.",
-          "anchor": "unit-33"
         },
         {
           "text": "It's hard because that's the way of faith. It feels like a fight because it is a fight.",
@@ -145,10 +305,6 @@
         {
           "text": "One of the reasons that that conflict happens and then gets worse is because we are not reasonable. And when we are unreasonable, because we are not rejoicing, therefore joy blesses our relationships by making us people who are reasonable.",
           "anchor": "unit-6"
-        },
-        {
-          "text": "He once wrote, \"The first great and primary business to which I ought to attend every day is to have my soul happy in the Lord.\"",
-          "anchor": "unit-36"
         }
       ],
       "external": [
@@ -159,15 +315,6 @@
           "attributed": true,
           "as_said": null,
           "anchor": "unit-36",
-          "excerpt": false
-        },
-        {
-          "text": "a cheerful heart is good medicine",
-          "author": null,
-          "work": null,
-          "attributed": false,
-          "as_said": "the Proverbs",
-          "anchor": "unit-28",
           "excerpt": false
         }
       ],
