@@ -3,9 +3,9 @@
   "region": "/SGchurch/MidwestNorthwest",
   "region_name": "Sovereign Grace Midwest/Northwest",
   "feature": {
-    "text": "Despite the changing circumstances of life, the joy of the Lord is our unchanging strength.",
-    "preacher": "Garret Watkins",
-    "church": "Grace Life Church"
+    "text": "Horizontal peace comes through vertical submission to God.",
+    "preacher": "Chris Oswald",
+    "church": "Providence Community Church"
   },
   "sermons": [
     {
@@ -26,21 +26,21 @@
           "anchor": "unit-48"
         },
         {
-          "text": "Peace has to come through people like that, at whatever level of society we're talking about, whether it be a marriage or a home or a church or a city or a nation, whatever level of organized society we're talking about, peace can only come through people who are willing to be taught God's ways and let him settle their disputes.",
-          "anchor": "unit-4",
-          "filler_removed": true
+          "text": "Horizontal peace comes through vertical submission to God.",
+          "anchor": "unit-2"
         },
         {
           "text": "Friends, when you are prideful, you're in the worst place possible. Because the Bible says that God opposes the proud. God opposes the proud. That's a bad place to be.",
           "anchor": "unit-41"
         },
         {
-          "text": "We're talking today about this theme that horizontal peace, that is peace with one another, comes through vertical submission to God. Horizontal peace comes through vertical submission to God.",
-          "anchor": "unit-2"
+          "text": "Peace has to come through people like that, at whatever level of society we're talking about, whether it be a marriage or a home or a church or a city or a nation, whatever level of organized society we're talking about, peace can only come through people who are willing to be taught God's ways and let him settle their disputes.",
+          "anchor": "unit-4",
+          "filler_removed": true
         },
         {
-          "text": "God sees that there is a way of peace. All that need- all that is needed for peace is for people to eagerly seek God's ways and try to walk in them. But he sees that there are some people who will simply not humble themselves.",
-          "anchor": "unit-20"
+          "text": "And the basic vision here of this text is that when people get over themselves and humbly submit themselves to the Lord, all of these things you currently using for self-promotion get turned into means of life and feeding others and cultivation and care.",
+          "anchor": "unit-10"
         }
       ],
       "external": [
@@ -135,19 +135,23 @@
           "anchor": "unit-14"
         },
         {
-          "text": "Despite the changing circumstances of life, the joy of the Lord is our unchanging strength.",
+          "text": "Paul understood firsthand in his own life the secret of being faithful despite the changing circumstances of life. And that secret is the joy of the Lord. Despite the changing circumstances of life, the joy of the Lord is our unchanging strength.",
           "anchor": "unit-21"
         },
         {
-          "text": "No longer in Adam, no longer in sin, no longer under the law. We are in Christ. These words remind us of our true identity. They they speak of our blessed assurance.",
+          "text": "No longer in Adam, no longer in sin, no longer under the law. We are in Christ. These words remind us of our true identity. They they speak of our blessed assurance. They teach us about a promise of protection that we can bank our entire life upon.",
           "anchor": "unit-33"
+        },
+        {
+          "text": "No, joy is not a pipe dream for tomorrow. It is a command for today because the Lord is at hand. Joy is urgent because joy is what transforms us.",
+          "anchor": "unit-18"
         },
         {
           "text": "One of the reasons that that conflict happens and then gets worse is because we are not reasonable. And when we are unreasonable, because we are not rejoicing, therefore joy blesses our relationships by making us people who are reasonable.",
           "anchor": "unit-6"
         },
         {
-          "text": "He once wrote, \"The first great and primary business to which I ought to attend every day is to have my soul happy in the Lord.\"",
+          "text": "He once wrote, \"The first great and primary business to which I ought to attend every day is to have my soul happy in the Lord.\" Pastor George Müller, he knew what his primary business was, and it wasn't to feed orphans. It was not to raise money. It was not to attend to whatever church business needed attention. It was to live happily in the Lord.",
           "anchor": "unit-36"
         }
       ],
@@ -166,12 +170,181 @@
           "author": null,
           "work": null,
           "attributed": false,
-          "as_said": "the Proverbs",
+          "as_said": "the Proverbs tell us",
           "anchor": "unit-28",
           "excerpt": false
         }
       ],
       "short": "Grace Life · Hastings"
+    },
+    {
+      "church": "Emmaus Road Church",
+      "city": "Bozeman",
+      "state": "MT",
+      "preacher": "Ron Boomsma",
+      "title": "Be Filled With The Spirit",
+      "ref": "Ephesians 5:18",
+      "url": "/SGchurch/EmmausRoadBozeman/sermons/be-filled-with-the-spirit-ephesians-5-18-2026-12-27.html",
+      "lines": [
+        {
+          "text": "It is not a one-and-done deal in your life. There is an activity that is ongoing.",
+          "anchor": "unit-13"
+        },
+        {
+          "text": "Being filled with the Spirit, in other words, This is a description of the normal Christian life all the time.",
+          "anchor": "unit-16"
+        },
+        {
+          "text": "The Holy Spirit is your Paraclete. It is God coming alongside you, helping you, guiding you. He is referred to as a helper, same term used for the wife that God created for Adam, a helper.",
+          "anchor": "unit-54"
+        },
+        {
+          "text": "When you do these kinds of things, you will grieve the Holy Spirit. So to say that the Spirit is grieved is to speak to a sense of sorrow inside a kind of bonded relationship.",
+          "anchor": "unit-28"
+        },
+        {
+          "text": "That moment is normal Christianity because the call is in that moment for you and I to realize I need to be filled with the Holy Spirit right now for this, in this situation.",
+          "anchor": "unit-20"
+        },
+        {
+          "text": "The Christian life without the Holy Spirit is boring, and the second half of Acts without the Holy Spirit is gonna be a boring series.",
+          "anchor": "unit-58"
+        }
+      ],
+      "external": [
+        {
+          "text": "Paraclete, which means literally someone who comes alongside of another",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "a word in the Greek that is the title",
+          "anchor": "unit-54",
+          "excerpt": false
+        }
+      ],
+      "short": "Emmaus Rd · Bozeman"
+    },
+    {
+      "church": "Center Church of Star",
+      "city": "Star",
+      "state": "ID",
+      "preacher": "Jeff",
+      "title": "Center Church Star | December 27, 2026",
+      "ref": "Matthew 2:19-23",
+      "url": "/SGchurch/CenterChurchStar/sermons/center-church-star-december-27-2026-2026-12-27.html",
+      "lines": [
+        {
+          "text": "And the most amazing thing about it is that those proclamations, that shot being called, outlives all of the mouths that actually speak of it. They don't even get to find out, they don't even get to know and see these things come, come about. But the Lord tells them to speak it, and doing so says, I am doing something something that is greater than you, Isaiah, that is greater than you, Hosea, greater than you, Jeremiah, that your eyes will not even behold.",
+          "anchor": "unit-9",
+          "filler_removed": true
+        },
+        {
+          "text": "God, in all of his power and all of his might, hundreds of years before, says, \"I am gonna do this thing. I am going to do this thing, and what I am going to do will not be tied to any excuse.",
+          "anchor": "unit-11"
+        },
+        {
+          "text": "This is, this is an amazing gift. God's protection for his purposes is meant to give us a growing confidence, not in ourselves, not in being familiar with life or like wisdom or something like that. It is to give us a growing confidence in the Lord we follow, in knowing his ways and knowing that he loves us and is kind to us and is going to protect us.",
+          "anchor": "unit-24"
+        },
+        {
+          "text": "You see, the more often you are familiar with the difficulties that will come in this life and God's protection and his guarding and his deliverance in those difficult times, in his helping us and guiding us and being in control, we stop driving white-knuckled and we start to just be familiar with, yep, this is dangerous.",
+          "anchor": "unit-22"
+        },
+        {
+          "text": "All these things are a demonstration that the Lord God God not only proclaims, but he protects his purposes. He guarantees them. There is no backup plan. There is no set of contingencies, of levers that will be flipped if this or that happens.",
+          "anchor": "unit-19"
+        },
+        {
+          "text": "If there is one thing that we can see on display over these weeks, it is that the life lived with God, the life lived for God, it is, as we have said so many times now, not going to be free. Of threat or opposition or attack. But the one that we love, the one that we aim to serve, the one that we follow, he is not easily intimidated.",
+          "anchor": "unit-17"
+        }
+      ],
+      "external": [
+        {
+          "text": "I'm gonna put it right there.",
+          "author": "Babe Ruth",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-10",
+          "excerpt": false
+        },
+        {
+          "text": "Can anything good come from Nazareth?",
+          "author": null,
+          "work": null,
+          "attributed": false,
+          "as_said": "Nathanael",
+          "anchor": "unit-33",
+          "excerpt": false
+        }
+      ],
+      "short": "Center Church · Star"
+    },
+    {
+      "church": "Covenant Life Fellowship",
+      "city": "Roseburg",
+      "state": "OR",
+      "preacher": "Dave York",
+      "title": "Always Abounding",
+      "ref": "1 Corinthians 15:58",
+      "url": "/SGchurch/CovenantLifeRoseburg/sermons/always-abounding-2026-12-27.html",
+      "lines": [
+        {
+          "text": "Doing what is right in the eyes of God and leaving the results in the hands of God over the long haul is success.",
+          "anchor": "unit-0"
+        },
+        {
+          "text": "It connects Christ's victory over all things to how his people are to respond to that glorious victory in Christ.",
+          "anchor": "unit-17"
+        },
+        {
+          "text": "Because our circumstances will give us a million reasons to quit. But Christ's victory. Christ's coming. Him being victorious over all. Him being the Chief Shepherd of the sheep. Him being the King of Kings and the Lord of Lords. The one who will come with with tattoos on his thighs that say, \"He is the King.\" He gives us every reason to remain faithful.",
+          "anchor": "unit-20"
+        },
+        {
+          "text": "How much of that stuff goes unnoticed, unacknowledged, unappreciated by other people? Most of it. But listen, your Heavenly Father sees all of it. He sees all of it, and he will reward you in his time.",
+          "anchor": "unit-52"
+        },
+        {
+          "text": "I wonder how much of our discouragement comes from assuming responsibility for something that only God has reserved for himself.",
+          "anchor": "unit-57"
+        },
+        {
+          "text": "God has promised that our labor in the Lord will never be wasted, but he hasn't promised that we'll see what he's accomplishing through our labor in the Lord.",
+          "anchor": "unit-61"
+        }
+      ],
+      "external": [
+        {
+          "text": "the best thing a Christian can do at his job is to be a great employee, working hard unto the Lord for the benefit of your employer.",
+          "author": "Tim Keller",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-47",
+          "excerpt": false
+        },
+        {
+          "text": "success in the Christian life and in Christian ministry is long-term faithfulness to God.",
+          "author": "my Christian friend",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-67",
+          "excerpt": false
+        },
+        {
+          "text": "I'm gonna pull a Charles Spurgeon on you and preach from one verse.",
+          "author": "Charles Spurgeon",
+          "work": null,
+          "attributed": true,
+          "as_said": null,
+          "anchor": "unit-4",
+          "excerpt": false
+        }
+      ],
+      "short": "Covenant Life · Roseburg"
     }
   ]
 }
